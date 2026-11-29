@@ -1,29 +1,29 @@
 {
-  "date": "2026-11-27",
-  "date_label": "27 de noviembre de 2026",
+  "date": "2026-11-29",
+  "date_label": "29 de noviembre de 2026",
   "greeting": "Buenos días, Effry",
   "briefing": {
     "duration_label": "2:30",
-    "script_text": "En el resumen de hoy nos enfrentamos a un panorama donde la inteligencia artificial sigue acelerando su penetración en todos los niveles: desde la infraestructura empresarial hasta las decisiones geopolíticas.\n\nComenzamos con un tema que preocupa a los líderes tecnológicos: la estabilidad de los sistemas. El presidente de Microsoft advierte que debemos prepararnos para los próximos meses debido al riesgo de más caídas ligadas a la IA. No es un comentario menor viniendo de uno de los mayores inversores en este espacio. La realidad es que el almacenamiento empresarial se ha convertido en un cuello de botella crítico para sostener la inferencia de IA a escala, algo que las compañías ya están priorizando en sus inversiones.\n\nEn el terreno de la seguridad, los datos son alarmantes. El 89% de los responsables de TI en España detecta uso no autorizado de IA en sus empresas, según Nutanix. Esto refleja una tendencia global: la inseguridad se ha convertido en una condición estructural de Internet. Para combatir esto, emergen soluciones como nexos.ai, que coloca más de 200 modelos detrás de un único gateway con límites presupuestarios y gobernanza integrada. También ha generado controversia el software open source T3 Code, que usa telemetría para identificar usuarios durante la programación con IA, levantando preguntas sobre privacidad.\n\nA nivel geopolítico, China sigue dando pasos significativos en la carrera por la IA desde el espacio. Este movimiento subraya que la competencia ya no se limita al territorio terrestre. Mientras tanto, en el ámbito de modelos, Sakana AI ha lanzado Namazu Small, un modelo de 30 mil millones de parámetros basado en Nemotron 3 Nano, demostrando que la innovación continúa en diferentes escalas. Tencent, por su parte, ha abierto el código de DFly2, una técnica de decodificación especulativa que reutiliza el cache de KV disperso del modelo objetivo, mejorando significativamente la eficiencia.\n\nEn el consumidor, el panorama es ambiguo. Durante el Black Friday, los consumidores aceptan la IA para buscar ofertas, pero la rechazan para pagar, revelando desconfianza selectiva en ciertos usos. Desde el lado corporativo, Kyndryl es claro: quienes ignoren esta transformación quedarán desplazados por competidores más ágiles.\n\nUna reflexión final: hace un año, la instalación de herramientas como OpenClaw transformó cómo algunos veían la IA, a pesar de sus limitaciones iniciales. Hoy, esa capacidad de adaptación sigue siendo relevante.\n\nGracias por escuchar, y nos vemos mañana con más novedades del mundo de la IA."
+    "script_text": "En el resumen de hoy destacamos cuatro avances que marcan tendencias claras en la industria de la inteligencia artificial.\n\nComenzamos con una noticia que tiene implicaciones significativas para el acceso a datos públicos en España. El Instituto Nacional de Estadística ha abierto oficialmente su protocolo MCP —Model Context Protocol— permitiendo que agentes de IA se conecten directamente a su base de datos. Los primeros tests demuestran que es funcional: un usuario logró generar gráficas sobre datos de desempleo en cuestión de minutos. Esto representa un cambio paradigmático: las administraciones públicas están reconociendo que los agentes de IA no son una amenaza, sino una herramienta legítima para acceder y procesar información oficial. Esperamos que otros organismos públicos sigan este modelo.\n\nEn el terreno de la generación de contenido visual, Simon Willison ha publicado hallazgos interesantes sobre la efectividad de las ilustraciones generadas por código versus modelos de imagen dedicados. Según sus tests, las ilustraciones code-driven resultan más útiles para aplicaciones específicas, particularmente en contextos técnicos y educativos. Esto sugiere que no siempre más parámetros o modelos más grandes garantizan mejores resultados; la estrategia importa tanto como la arquitectura.\n\nTambién tenemos novedades en OCR, donde LlamaIndex ha lanzado OCRia-nano-1, un modelo de 8.1 millones de parámetros optimizado específicamente para correr en CPUs. La importancia aquí es clara: el reconocimiento óptico de caracteres se está democratizando. No necesitarás GPUs costosas para procesar documentos digitalizados en volumen, lo que abre oportunidades para pequeñas empresas y proyectos con presupuestos limitados.\n\nFinalmente, Samsung está experimentando con una capacidad que suena casi futurista: la posibilidad de ajustar el ángulo de fotografías ya capturadas. Esta tecnología, aún en fase de testing, podría revolucionar la postproducción móvil, permitiendo que usuarios corrijan composiciones sin necesidad de retomar la fotografía. Es un ejemplo de cómo la IA se integra en workflows cotidianos, no solo como un servicio independiente, sino como una capa transparente en dispositivos que ya usamos.\n\nEn síntesis: hoy vimos apertura de datos públicos a agentes de IA, refinamiento en generación visual, democratización de OCR y mejora en captura fotográfica. Son movimientos que apuntan hacia una IA más integrada, accesible y práctica.\n\nGracias por escuchar, y nos vemos mañana con más novedades del mundo de la IA."
   },
   "stats": {
     "new_articles": 40,
     "sources": 44,
-    "updated_label": "08:58"
+    "updated_label": "13:55"
   },
   "iaday": {
     "reading_minutes": "24 min",
     "audio_duration": "2:30",
     "key_count": 3,
-    "papers_count": 15,
-    "repos_count": 10,
-    "videos_count": 4,
+    "papers_count": 5,
+    "repos_count": 13,
+    "videos_count": 9,
     "impact": "Alto"
   },
   "thirty_seconds": [
-    "Feliperrgama/agente_de_análisis_de_datos",
-    "Zhengxinjava-cpu/agent-anti-fraude",
-    "Arsumjavaid-cs/descodificado-ml"
+    "Gyr0byte/Agentic-AI",
+    "Arkaya-Labs/Larch",
+    "MisterCatYes/Project-KAT"
   ],
   "articles": [
     {
@@ -32,117 +32,154 @@
       "lang": "en",
       "cat": "Modelos",
       "content_type": "repo",
-      "title": "Feliperrgama/agente_de_análisis_de_datos",
-      "summary": "⭐ 0 estrellas — Agente inteligente de análisis de datos desarrollado con Python, Deep Agents, LangChain, LangGraph y Gemini, capaz de analizar archivos CSV,",
-      "time": "21h",
-      "url": "https://github.com/feliperrgama/data-analysis-agent",
+      "title": "Gyr0byte/Agentic-AI",
+      "summary": "⭐ 0 estrellas — Un repositorio práctico que explora el Agentic AI, LangChain, LangGraph, RAG, RAG sin vectores, Agentes Profundos, Barreras de Seguridad para",
+      "time": "13h",
+      "url": "https://github.com/gyr0byte/Agentic-AI",
       "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "repo",
+      "title": "Arkaya-Labs/Larch",
+      "summary": "⭐ 3 estrellas — Inferencia local LLM rápida en tu propio GPU, construido para manejar muchas chateadas y tareas de agente al mismo tiempo sin ralentizarse. Se",
+      "time": "107h",
+      "url": "https://github.com/Arkaya-Labs/Larch",
+      "stars": "3"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "repo",
+      "title": "MisterCatYes/Project-KAT",
+      "summary": "⭐ 3 estrellas — Bot de código abierto para Discord en Python impulsado por el AI de Google Gemini. Puedes chatear con él, recuerda cosas sobre las personas, y",
+      "time": "68h",
+      "url": "https://github.com/MisterCatYes/Project-KAT",
+      "stars": "3"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "repo",
+      "title": "NetCore-Technologies/FORGE",
+      "summary": "⭐ 3 estrellas — Una plataforma de desarrollo de código abierto para la verificación de código, la seguridad de agentes de inteligencia artificial, la",
+      "time": "37h",
+      "url": "https://github.com/NetCore-Technologies/FORGE",
+      "stars": "3"
+    },
+    {
+      "source": "Hugging Face — Daily Papers",
+      "source_type": "huggingface",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "paper",
+      "title": "Markdown no es un firewall: cuatro agentes de codificación, un archivo de reglas, cuatro límites",
+      "summary": "Los equipos incluyen un archivo de reglas en una repositorio y lo llaman un control para los agentes de codificación. Un estudio registrado encontró que los",
+      "time": "237h",
+      "url": "https://huggingface.co/papers/2611.27112"
+    },
+    {
+      "source": "GitHub Trending — Jupyter",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "repo",
+      "title": "Didier019/asistente_multimodal_de_inteligencia Artificial_facturas",
+      "summary": "⭐ 0 estrellas — Asistente multimodal basado en inteligencia artificial para el procesamiento de facturas, OCR, reconocimiento de voz, recuperación de",
+      "time": "45h",
+      "url": "https://github.com/didier019/multimodal-ai-invoice-assistant",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "repo",
+      "title": "Albatany/habilidad-barco",
+      "summary": "⭐ 6 estrellas — Envíe su habilidad de agente a GitHub en un solo comando: verificado contra la especificación, marcado para los agentes que ignorarán parte de",
+      "time": "10h",
+      "url": "https://github.com/Albatany/ship-skill",
+      "stars": "6"
+    },
+    {
+      "source": "GitHub Trending — Jupyter",
+      "source_type": "github",
+      "lang": "es",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "YeraiCaballero/Data-Science-AI",
+      "summary": "⭐ 0 estrellas — Mi recorrido de aprendizaje en Python, análisis de datos, machine learning e inteligencia artificial: scripts, notebooks y proyectos.",
+      "time": "5h",
+      "url": "https://github.com/YeraiCaballero/Data-Science-AI",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "Red2076-arch/waifu2x-image-upscaler-windows",
+      "summary": "⭐ 1119 estrellas — Free AI image upscaler y photo denoiser para Windows impulsado por la aceleración GPU Vulkan y redes neuronales ncnn.",
+      "time": "49h",
+      "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
+      "stars": "1119"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "4ditya-sharma/trabajo-radar",
+      "summary": "⭐ 11 estrellas — Practicas y primeros puestos tecnológicos en India + trabajo remoto, actualizados todos los mañanas",
+      "time": "49h",
+      "url": "https://github.com/4ditya-sharma/job-radar",
+      "stars": "11"
+    },
+    {
+      "source": "GitHub Trending — Python",
+      "source_type": "github",
+      "lang": "es",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "McBot-Studio/McBot.studio",
+      "summary": "⭐ 2 estrellas — Sin descripción",
+      "time": "66h",
+      "url": "https://github.com/McBot-Studio/McBot.studio",
+      "stars": "2"
     },
     {
       "source": "GitHub Trending — Python",
       "source_type": "github",
       "lang": "en",
-      "cat": "Modelos",
+      "cat": "Herramientas",
       "content_type": "repo",
-      "title": "Zhengxinjava-cpu/agent-anti-fraude",
-      "summary": "⭐ 2 estrellas — 反诈卫士 · AI 反诈骗智能助手（FastAPI + RAG + Render）",
-      "time": "20h",
-      "url": "https://github.com/zhengxinjava-cpu/anti-fraud-agent",
+      "title": "Sumansuhan1902/AI-Career-Navigator",
+      "summary": "⭐ 2 estrellas — Una plataforma de orientación profesional impulsada por IA que analiza currículos, encaja descripciones de empleos, recomienda carreras",
+      "time": "78h",
+      "url": "https://github.com/sumansuhan1902/AI-Career-Navigator",
       "stars": "2"
     },
     {
-      "source": "GitHub Trending — Jupyter",
-      "source_type": "github",
-      "lang": "en",
-      "cat": "Modelos",
-      "content_type": "repo",
-      "title": "Arsumjavaid-cs/descodificado-ml",
-      "summary": "⭐ 0 estrellas — Conceptos avanzados de aprendizaje automático y aprendizaje profundo, decodificados desde cero. Códigos, cuadernos de notas y diagramas detrás",
-      "time": "16h",
-      "url": "https://github.com/arsumjavaid-cs/decoded-ml",
-      "stars": "0"
-    },
-    {
-      "source": "GitHub Trending — IA",
-      "source_type": "github",
-      "lang": "en",
-      "cat": "Modelos",
-      "content_type": "repo",
-      "title": "Cairn-Foundry/atlas",
-      "summary": "⭐ 5 estrellas — Una fábrica de agentes Claude Code, supervisada por un AI orquestador y dirigida por usted.",
-      "time": "26h",
-      "url": "https://github.com/Cairn-Foundry/atlas",
-      "stars": "5"
-    },
-    {
-      "source": "Hugging Face — Daily Papers",
-      "source_type": "huggingface",
-      "lang": "en",
-      "cat": "Modelos",
-      "content_type": "paper",
-      "title": "Solve Vision con Código: Los Agentes que Codifican son Mejores Razonadores Visuales que los Modelos de Video",
-      "summary": "Los modelos de generación de videos se evalúan cada vez más como razonadores visuales: dada una primera imagen y un prompt en lenguaje natural, ¿puede el",
-      "time": "64h",
-      "url": "https://huggingface.co/papers/2611.34813"
-    },
-    {
-      "source": "Hugging Face — Daily Papers",
-      "source_type": "huggingface",
-      "lang": "en",
-      "cat": "Modelos",
-      "content_type": "paper",
-      "title": "OS-Omni: Evaluación de Agentes de Computación Generalistas en Flujo de Trabajo a Largo Plazo Across Plataformas",
-      "summary": "Los agentes que utilizan computadoras se esperan cada vez más para completar metas de usuario realistas en lugar de acciones GUI aisladas. Sin embargo, los",
-      "time": "64h",
-      "url": "https://huggingface.co/papers/2611.34232"
-    },
-    {
-      "source": "GitHub Trending — IA",
+      "source": "GitHub Trending — Python",
       "source_type": "github",
       "lang": "en",
       "cat": "Herramientas",
       "content_type": "repo",
-      "title": "R3DRUN3/reconai",
-      "summary": "⭐ 14 estrellas — IA que toca tu propia puerta 🛰️",
-      "time": "26h",
-      "url": "https://github.com/R3DRUN3/reconai",
-      "stars": "14"
-    },
-    {
-      "source": "GitHub Trending — IA",
-      "source_type": "github",
-      "lang": "en",
-      "cat": "Herramientas",
-      "content_type": "repo",
-      "title": "Zhou2040321-prog/free-ai-api",
-      "summary": "⭐ 5 estrellas — API gratuito de IA | Plataforma de prueba para desarrolladores de AI sin fines de lucro | Sin límite diario | Regístrese y obtenga 50 yuan |",
-      "time": "41h",
-      "url": "https://github.com/zhou2040321-prog/free-ai-api",
-      "stars": "5"
-    },
-    {
-      "source": "GitHub Trending — Jupyter",
-      "source_type": "github",
-      "lang": "en",
-      "cat": "Investigación",
-      "content_type": "repo",
-      "title": "JavaScript para la detección de malware",
-      "summary": "⭐ 0 estrellas — Aprendizaje automático para la detección de JavaScript malicioso utilizando características estáticas, dinámicas y híbridas. Proyecto",
-      "time": "17h",
-      "url": "https://github.com/GaDonn/javascript-malware-detection",
-      "stars": "0"
-    },
-    {
-      "source": "GitHub Trending — Jupyter",
-      "source_type": "github",
-      "lang": "en",
-      "cat": "Investigación",
-      "content_type": "repo",
-      "title": "Tanu3010/EIREE_AI-Assistant",
-      "summary": "⭐ 0 estrellas — Asistente de voz inteligente basado en IA que utiliza NLP, Aprendizaje Automático, modelo comparativo Amazon MASSIVE, reconocimiento de habla y",
-      "time": "3h",
-      "url": "https://github.com/Tanu3010/EIREE_AI-Assistant",
-      "stars": "0"
+      "title": "GameDevSignals/awesome-ai-game-dev",
+      "summary": "⭐ 1 estrella — Un guía para campos de inteligencia artificial para desarrolladores de juegos, con fuentes primarias y pequeños tests que puedes ejecutar en tu",
+      "time": "47h",
+      "url": "https://github.com/GameDevSignals/awesome-ai-game-dev",
+      "stars": "1"
     },
     {
       "source": "GitHub Trending — Jupyter",
@@ -150,22 +187,10 @@
       "lang": "en",
       "cat": "Herramientas",
       "content_type": "repo",
-      "title": "Rwodh/Python-Notebooks",
-      "summary": "⭐ 0 estrellas — Cuadernos de Jupyter provenientes de mis cursos universitarios: algoritmos de búsqueda en inteligencia artificial, minería de reglas de",
-      "time": "16h",
-      "url": "https://github.com/rwodh/Python-Notebooks",
-      "stars": "0"
-    },
-    {
-      "source": "GitHub Trending — Jupyter",
-      "source_type": "github",
-      "lang": "en",
-      "cat": "Herramientas",
-      "content_type": "repo",
-      "title": "Raheeemm/Clasificación-de-flor-red-neuronal-profunda",
-      "summary": "⭐ 0 estrellas — Clasificación de imágenes de flores utilizando una Red Neuronal Profunda (RNP) construida con Python, TensorFlow y Keras. Implementa la función",
-      "time": "16h",
-      "url": "https://github.com/Raheeemm/Flower-classification-deep-neural-network",
+      "title": "Ghulam-mustafa-katbar/prevision-de-precios-de-casas",
+      "summary": "⭐ 0 estrellas — machine-learning, scikit-learn, python, data-science, regresión, aprendizaje en ensambles, predicción conformal, bienes raíces, Pakistán,",
+      "time": "50h",
+      "url": "https://github.com/ghulam-mustafa-katbar/house-price-prediction",
       "stars": "0"
     },
     {
@@ -174,21 +199,10 @@
       "lang": "en",
       "cat": "Modelos",
       "content_type": "paper",
-      "title": "StateWeaver: Coordinación Multientidad de Transiciones de Estado de Historia para la Generación de Video a Largo Plazo",
-      "summary": "Los modelos de fundamentos de video modernos generan clips de video de alta calidad breves, pero mantener la consistencia en videos largos y representar",
-      "time": "64h",
-      "url": "https://huggingface.co/papers/2611.34290"
-    },
-    {
-      "source": "Hugging Face — Daily Papers",
-      "source_type": "huggingface",
-      "lang": "en",
-      "cat": "Industria",
-      "content_type": "paper",
-      "title": "Lo que un Tablero de Líderes de Predicción Puede Establecer: Informe de Resolución para Modelos de Series Temporales sin Etiquetas",
-      "summary": "Un modelo de fundación para series de tiempo se preentrena una sola vez y luego se le pide predecir series que nunca ha visto, por lo que la evidencia de su",
-      "time": "112h",
-      "url": "https://huggingface.co/papers/2611.31619"
+      "title": "Revisando los LLMs como Ingenieros de Contexto",
+      "summary": "A medida que los modelos de lenguaje de gran escala (LLMs) se utilizan en una amplia gama de nuevas tareas, la ingeniería del contexto se convierte en un",
+      "time": "165h",
+      "url": "https://huggingface.co/papers/2611.30494"
     },
     {
       "source": "Hugging Face — Daily Papers",
@@ -196,43 +210,10 @@
       "lang": "en",
       "cat": "Modelos",
       "content_type": "paper",
-      "title": "Cuando una agente de inteligencia artificial comete un error en una base de datos, ¿qué decide el daño?",
-      "summary": "Los agentes de IA ahora ejecutan sentencias contra bases de datos de producción, y varios de los incidentes posteriores eliminaron datos de producción,",
-      "time": "112h",
-      "url": "https://huggingface.co/papers/2611.30483"
-    },
-    {
-      "source": "Hugging Face — Daily Papers",
-      "source_type": "huggingface",
-      "lang": "en",
-      "cat": "Modelos",
-      "content_type": "paper",
-      "title": "Aprendizaje de Políticas Consciente de Fronteras para la Manipulación Robótica Orquestada por Agentes",
-      "summary": "Sistemas de robots orquestados por agentes combinan la capacidad general de razonamiento de los agentes multimodales con el control físico preciso de las",
-      "time": "88h",
-      "url": "https://huggingface.co/papers/2611.32238"
-    },
-    {
-      "source": "Hugging Face — Daily Papers",
-      "source_type": "huggingface",
-      "lang": "en",
-      "cat": "Modelos",
-      "content_type": "paper",
-      "title": "DRBench Pro: Una referencia basada en el conocimiento para agentes de investigación profunda especializados",
-      "summary": "Los agentes de investigación profunda recopilan información de múltiples fuentes e integran esta información en informes sobre preguntas complejas y abiertas.",
-      "time": "64h",
-      "url": "https://huggingface.co/papers/2611.34852"
-    },
-    {
-      "source": "Hugging Face — Daily Papers",
-      "source_type": "huggingface",
-      "lang": "en",
-      "cat": "Investigación",
-      "content_type": "paper",
-      "title": "Leer, No Adaptar: Desbloquear Conocimientos Visuales Congelados para la Detección de Imágenes Generadas por IA",
-      "summary": "La generalización a generadores de imágenes no vistas ha impulsado los esfuerzos para adaptar representaciones visuales preentrenadas para la detección. Sin",
-      "time": "64h",
-      "url": "https://huggingface.co/papers/2611.34719"
+      "title": "LayoutRecall: Preservación del Apariencia en la Edición de Imágenes Controlada por el Diseño 3D en Varios Turnos",
+      "summary": "El edición de imágenes con control de disposición 3D otorga a los usuarios un control explícito sobre la colocación de objetos y la perspectiva de la cámara.",
+      "time": "117h",
+      "url": "https://huggingface.co/papers/2611.33885"
     },
     {
       "source": "Hugging Face — Daily Papers",
@@ -240,10 +221,10 @@
       "lang": "en",
       "cat": "Herramientas",
       "content_type": "paper",
-      "title": "ShowNow: Flujo Especulativo de Alto Nivel para Modelos de Mundos Respnsivos",
-      "summary": "Los modelos de mundo interactivos deben generar video continuamente mientras responden rápidamente a las acciones del usuario. Sólo el flujo de trabajo en",
-      "time": "64h",
-      "url": "https://huggingface.co/papers/2611.34693"
+      "title": "BiSAT: Tokenización semántico-acústica bidireccional para modelos de lenguaje del habla",
+      "summary": "Los modelos de lenguaje de habla (LMs) generan habla como secuencias de tokens discretos. Su tokenizador debe, por lo tanto, preservar tanto el detalle",
+      "time": "165h",
+      "url": "https://huggingface.co/papers/2611.30723"
     },
     {
       "source": "Hugging Face — Daily Papers",
@@ -251,87 +232,10 @@
       "lang": "en",
       "cat": "Herramientas",
       "content_type": "paper",
-      "title": "InitFree-SfM: When Initialization-Free Bundle Adjustment meets Learned Structure-from-Motion",
-      "summary": "El ajuste de bundle libre de inicialización (InitFree BA) busca recuperar conjuntamente las posiciones de las cámaras y la estructura del escenario sin",
-      "time": "112h",
-      "url": "https://huggingface.co/papers/2611.31516"
-    },
-    {
-      "source": "Hugging Face — Daily Papers",
-      "source_type": "huggingface",
-      "lang": "en",
-      "cat": "Investigación",
-      "content_type": "paper",
-      "title": "Características preentrenadas tabulares y la medición de proximidad financiera",
-      "summary": "La teoría del arbitraje espacial de precios (S-APT) extiende los modelos de factores para permitir que los retornos se extiendan entre empresas conectadas, más",
-      "time": "112h",
-      "url": "https://huggingface.co/papers/2611.31491"
-    },
-    {
-      "source": "Hugging Face — Daily Papers",
-      "source_type": "huggingface",
-      "lang": "en",
-      "cat": "Herramientas",
-      "content_type": "paper",
-      "title": "Muchas Maneras de Multiplicar Matrices 3x3: Un Conjunto de Datos Grande de Esquemas de Rango 23",
-      "summary": "Se presenta un conjunto de datos públicamente disponible con 62029 esquemas de rango 23 para la multiplicación de matrices 3x3. Cada esquema en él tiene su",
-      "time": "112h",
-      "url": "https://huggingface.co/papers/2611.31155"
-    },
-    {
-      "source": "Hugging Face — Daily Papers",
-      "source_type": "huggingface",
-      "lang": "en",
-      "cat": "Investigación",
-      "content_type": "paper",
-      "title": "Supervisión con Juzgamiento: Aprendiendo a Intervenir para Seguridad Multimodal",
-      "summary": "Cuando el contexto visual hace que una solicitud ordinaria sea peligrosa de responder tal como se le pide, una negación generalizada puede dejar sin resolver",
-      "time": "160h",
-      "url": "https://huggingface.co/papers/2611.28849"
-    },
-    {
-      "source": "Hugging Face — Daily Papers",
-      "source_type": "huggingface",
-      "lang": "en",
-      "cat": "Herramientas",
-      "content_type": "paper",
-      "title": "Generación como Codificación en Sentido Inverso",
-      "summary": "Las representaciones visuales preentrenadas aceleran el aprendizaje generativo al abstraerse de la apariencia y los detalles espaciales. Sin embargo, la misma",
-      "time": "64h",
-      "url": "https://huggingface.co/papers/2611.34782"
-    },
-    {
-      "source": "Hugging Face — Daily Papers",
-      "source_type": "huggingface",
-      "lang": "en",
-      "cat": "Investigación",
-      "content_type": "paper",
-      "title": "Modelado Clínico Multimodal por Decisiones mediante la Grounding Anatomical y la Calibración de Confianza",
-      "summary": "Las decisiones clínicas estructuradas basadas en tomografía computarizada (TC) volumétrica requieren predicciones anatómicamente fundamentadas y estimaciones",
-      "time": "88h",
-      "url": "https://huggingface.co/papers/2611.32993"
-    },
-    {
-      "source": "Migue Baena IA",
-      "source_type": "youtube",
-      "lang": "es",
-      "cat": "Videos",
-      "content_type": "video",
-      "title": "Deja de crear agentes de IA: esto recomiendan los ingenieros de Claude",
-      "summary": "Dos ingenieros de Anthropic lo dicen claro: deja de crear un agente nuevo para cada tarea y dale habilidades (skills) al que ya tienes. En este vídeo",
-      "time": "19h",
-      "url": "https://www.youtube.com/watch?v=fNx77UK1G80"
-    },
-    {
-      "source": "Two Minute Papers",
-      "source_type": "youtube",
-      "lang": "en",
-      "cat": "Videos",
-      "content_type": "video",
-      "title": "El nuevo AI de DeepMind ha cambiado la carrera por el AI.",
-      "summary": "❤️ Revisa Lambda aquí y únete a su nube de GPU: https://lambda.com/papers 📝 El informe de seguridad está disponible aquí:",
-      "time": "3h",
-      "url": "https://www.youtube.com/watch?v=u6UYsl-KEoc"
+      "title": "Neuronas Integradoras Atómicas Dampiadas (DAWIN): Una Primitiva Universal para el Aprendizaje Espacio-Temporal Continuo",
+      "summary": "Las neuronas artificiales convencionales separan la agregación espacial de las características de la observación continua en el tiempo físico, limitando su",
+      "time": "165h",
+      "url": "https://huggingface.co/papers/2611.30025"
     },
     {
       "source": "Gentleman Programming",
@@ -339,10 +243,98 @@
       "lang": "es",
       "cat": "Videos",
       "content_type": "video",
-      "title": "CodeRabbit: la IA encontró un fallo real en mi código",
-      "summary": "CodeRabbit Secure | ¿Cómo encontrás un fallo real en tu código y comprobás que el arreglo funciona? Lo probé en Engram, mi proyecto open source. Este video",
-      "time": "21h",
-      "url": "https://www.youtube.com/watch?v=paVu9JUfTjU"
+      "title": "Gentle AI 5.1: menos frenos y menos sobreingeniería",
+      "summary": "Gentle AI v5.1.0 y Gentle Shell v5.1.0. Reescribimos las instrucciones para que el agente no corte el turno mientras le queda un paso que ya autorizaste",
+      "time": "45h",
+      "url": "https://www.youtube.com/shorts/pQ0n81gjioI"
+    },
+    {
+      "source": "Nichonauta",
+      "source_type": "youtube",
+      "lang": "es",
+      "cat": "Videos",
+      "content_type": "video",
+      "title": "Optimizar IA 🚀 Estrategias para usar Modelos Grandes con Poca VRAM",
+      "summary": "Aprende a optimizar IA para ejecutar modelos de lenguaje de gran tamaño en hardware doméstico con recursos limitados. En este video, exploramos estrategias",
+      "time": "47h",
+      "url": "https://www.youtube.com/watch?v=l9kGwmPO50A"
+    },
+    {
+      "source": "Migue Baena IA",
+      "source_type": "youtube",
+      "lang": "es",
+      "cat": "Videos",
+      "content_type": "video",
+      "title": "Cómo usar Claude Code GRATIS (sin suscripción)",
+      "summary": "Crea tu web con Hostinger con Descuento con el código MIGUEBAENA10: https://www.hostg.xyz/SHK1r Así puedes usar Claude Code gratis, sin suscripción: lo",
+      "time": "ahora",
+      "url": "https://www.youtube.com/watch?v=X4J1VCz1Xcc"
+    },
+    {
+      "source": "Nichonauta",
+      "source_type": "youtube",
+      "lang": "es",
+      "cat": "Videos",
+      "content_type": "video",
+      "title": "IA de Efectos de Sonido para Juegos 🔊 Probando MOS Sound Effect en ComfyUI",
+      "summary": "En este video exploramos el potencial de una nueva IA de efectos de sonido para juegos llamada MOS Sound Effect. Si estás desarrollando un videojuego y",
+      "time": "23h",
+      "url": "https://www.youtube.com/watch?v=kn2AuuHEFWI"
+    },
+    {
+      "source": "Xataka IA",
+      "source_type": "rss",
+      "lang": "es",
+      "cat": "Modelos",
+      "content_type": "news",
+      "title": "El INE ya permite conectar agentes de IA con su MCP oficial. Acabo de probarlo y me ha creado una gráfica del paro en minutos",
+      "summary": "<p> <img",
+      "time": "3h",
+      "url": "https://www.xataka.com/robotica-e-ia/ine-permite-conectar-agentes-ia-su-mcp-oficial-acabo-probarlo-me-ha-creado-grafica-paro-minutos"
+    },
+    {
+      "source": "Migue Baena IA",
+      "source_type": "youtube",
+      "lang": "es",
+      "cat": "Videos",
+      "content_type": "video",
+      "title": "Anthropic acaba de cambiar las reglas de Claude Code",
+      "summary": "Las instrucciones que añadiste para que Claude Code trabajara mejor pueden estar frenándolo. Lydia Hallie, del equipo de Claude Code en Anthropic, ha explicado",
+      "time": "24h",
+      "url": "https://www.youtube.com/watch?v=hrsuKVJ6GG4"
+    },
+    {
+      "source": "Migue Baena IA",
+      "source_type": "youtube",
+      "lang": "es",
+      "cat": "Videos",
+      "content_type": "video",
+      "title": "Crea una campaña de marketing completa usando Manus 😎🚀",
+      "summary": "¿Y si pudieras crear una campaña de marketing completa usando una sola herramienta de IA? 🤩🚀 👉🏻 Con Manus puedes pasar del enlace de un producto a una campaña",
+      "time": "50h",
+      "url": "https://www.youtube.com/shorts/UlMClqIc-Rc"
+    },
+    {
+      "source": "Gentleman Programming",
+      "source_type": "youtube",
+      "lang": "es",
+      "cat": "Videos",
+      "content_type": "video",
+      "title": "La IA escribió el fix, pero el que aprueba soy yo",
+      "summary": "Code review con IA | Fix with AI propone el arreglo y el test de regresión. Las reglas del repo lo frenaron: revisar y aprobar sigue siendo mi responsabilidad.",
+      "time": "23h",
+      "url": "https://www.youtube.com/shorts/H1zNscv8AKU"
+    },
+    {
+      "source": "Gentleman Programming",
+      "source_type": "youtube",
+      "lang": "es",
+      "cat": "Videos",
+      "content_type": "video",
+      "title": "Falsos positivos: 40 alertas y 38 eran humo",
+      "summary": "Falsos positivos en seguridad | Una alerta no alcanza: comprobé el finding con un test contra main antes de darlo por real. Colaboración paga con CodeRabbit.",
+      "time": "47h",
+      "url": "https://www.youtube.com/shorts/xSxsEkMI1mY"
     },
     {
       "source": "AlehandoroVR",
@@ -350,10 +342,21 @@
       "lang": "es",
       "cat": "Videos",
       "content_type": "video",
-      "title": "Meta Glasses Adventure las gafas inteligentes más bataratas",
-      "summary": "Link para ver los precios: https://metacreator.pxf.io/PzQxLQ #MetaAffiliate #commissioneligible #MetaGlassesSale 🛒 Tiendas y descuentos 🏪 Adaptadores VR",
-      "time": "20h",
-      "url": "https://www.youtube.com/shorts/DY13RHxCkGY"
+      "title": "Meta Quest y Windows 11 EVOLUCIONAN ¡Mejoras en la nueva versión!",
+      "summary": "Meta Quest 3 y Quest 3S estrenan el alquiler y la compra de más de 150 películas en 3D en Estados Unidos. Os cuento qué sabemos de su llegada a España y qué",
+      "time": "48h",
+      "url": "https://www.youtube.com/watch?v=tN52DjrF17I"
+    },
+    {
+      "source": "Simon Willison",
+      "source_type": "rss",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "news",
+      "title": "Las ilustraciones impulsadas por el código de inteligencia artificial son más útiles que las imágenes provenientes de modelos dedicados de imágenes.",
+      "summary": "<p>Una tendencia interesante en los LLMs de frontera lanzados en la segunda mitad de 2026 es que tienden a ser mucho mejores en el razonamiento visual y en el",
+      "time": "23h",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
     },
     {
       "source": "Xataka IA",
@@ -361,54 +364,76 @@
       "lang": "es",
       "cat": "Modelos",
       "content_type": "news",
-      "title": "El revuelo con T3 Code y programar con IA, explicado: un software open source que usa telemetría para identificar al usuario",
+      "title": "GPTZero y Pangram se pelean por ser el mejor detector de textos hechos con IA. Los he probado y basta cambiar unas frases para engañarlos",
       "summary": "<p> <img",
-      "time": "3h",
-      "url": "https://www.xataka.com/robotica-e-ia/revuelo-t3-code-programar-ia-explicado-software-open-source-que-usa-telemetria-para-identificar-al-usuario"
-    },
-    {
-      "source": "Silicon España",
-      "source_type": "rss",
-      "lang": "es",
-      "cat": "Modelos",
-      "content_type": "news",
-      "title": "El almacenamiento empresarial está llamado a sostener la inferencia de IA",
-      "summary": "Más allá de la capacidad de cómputo, los LLM o la arquitectura de las GPU, el almacenamiento se ha convertido en \"el agua de la IA\", o el elemento primario",
-      "time": "3h",
-      "url": "https://www.silicon.es/el-almacenamiento-empresarial-esta-llamado-a-sostener-la-inferencia-de-ia-2586526"
-    },
-    {
-      "source": "Xataka IA",
-      "source_type": "rss",
-      "lang": "es",
-      "cat": "Modelos",
-      "content_type": "news",
-      "title": "La carrera por la inteligencia artificial ya no se libra solo en la Tierra: China acaba de dar otro paso desde el espacio",
-      "summary": "<p> <img",
-      "time": "5h",
-      "url": "https://www.xataka.com/espacio/carrera-inteligencia-artificial-no-se-libra-solo-tierra-china-acaba-dar-otro-paso-espacio"
-    },
-    {
-      "source": "Xataka IA",
-      "source_type": "rss",
-      "lang": "es",
-      "cat": "Modelos",
-      "content_type": "news",
-      "title": "\"Tenemos que prepararnos para los próximos meses\": el presidente de Microsoft alerta del riesgo de más caídas ligado a la IA",
-      "summary": "<p> <img",
-      "time": "14h",
-      "url": "https://www.xataka.com/seguridad/tenemos-que-prepararnos-para-proximos-meses-presidente-microsoft-alerta-riesgo-caidas-ligado-a-ia"
+      "time": "52h",
+      "url": "https://www.xataka.com/robotica-e-ia/gptzero-pangram-se-pelean-ser-mejor-detector-textos-hechos-ia-he-probado-basta-cambiar-unas-frases-para-enganarlos"
     },
     {
       "source": "MarkTechPost",
       "source_type": "rss",
       "lang": "en",
-      "cat": "Investigación",
+      "cat": "Modelos",
       "content_type": "release",
-      "title": "Sakana AI lanza Namazu Small, un modelo de 30B construido sobre Nemotron 3 Nano.",
-      "summary": "<p>Sakana AI lanzó Sakana Namazu Small, un modelo de razonamiento de 30B-A3B construido en NVIDIA Nemotron 3 Nano. Logra una puntuación promedio de 60.1 en 25",
-      "time": "13h",
-      "url": "https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano/"
+      "title": "LlamaIndex lanza OCRia-nano-1: modelo de OCR de 8,1 millones de parámetros para CPUs",
+      "summary": "Se lanzó OCRia-nano-1 por LlamaIndex, un modelo de OCR con 8.1 millones de parámetros que ejecuta dentro de LiteParse en CPU. Lee texto, reconstruye tablas y",
+      "time": "11h",
+      "url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/"
+    },
+    {
+      "source": "Xataka IA",
+      "source_type": "rss",
+      "lang": "es",
+      "cat": "Herramientas",
+      "content_type": "news",
+      "title": "En silencio, China ya hace casi una de cada once memorias DRAM del mundo: la IA paga sus fábricas",
+      "summary": "<p> <img",
+      "time": "29h",
+      "url": "https://www.xataka.com/componentes/china-fabrica-casi-cada-once-memorias-dram-mundo-ia-le-esta-pagando-fabrica"
+    },
+    {
+      "source": "Xataka IA",
+      "source_type": "rss",
+      "lang": "es",
+      "cat": "Herramientas",
+      "content_type": "news",
+      "title": "Tras arrasar en matemáticas y ciberseguridad, la IA tiene nuevo objetivo: liberar las funciones capadas de tu cámara de fotos",
+      "summary": "<p> <img",
+      "time": "31h",
+      "url": "https://www.xataka.com/robotica-e-ia/arrasar-matematicas-ciberseguridad-ia-tiene-nuevo-objetivo-liberar-funciones-capadas-tu-camara-fotos"
+    },
+    {
+      "source": "Xataka IA",
+      "source_type": "rss",
+      "lang": "es",
+      "cat": "Industria",
+      "content_type": "news",
+      "title": "Taiwán sufre la mayor fuga de capital extranjero de su historia y la IA es la gran sospechosa",
+      "summary": "<p> <img",
+      "time": "50h",
+      "url": "https://www.xataka.com/empresas-y-economia/taiwan-sufre-mayor-fuga-capital-extranjero-su-historia-ia-gran-sospechosa"
+    },
+    {
+      "source": "Silicon España",
+      "source_type": "rss",
+      "lang": "es",
+      "cat": "Investigación",
+      "content_type": "news",
+      "title": "Fortinet radiografía el nuevo tablero de la ciberseguridad para 2027",
+      "summary": "Según el fabricante de soluciones de seguridad, la IA está dando un vuelco a ambos lados: tanto los que atacan como los que deben defenderse están integrando",
+      "time": "52h",
+      "url": "https://www.silicon.es/fortinet-radiografia-el-nuevo-tablero-de-la-ciberseguridad-para-2027-2586556"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "news",
+      "title": "El Paso de Trainium3 a la Vía: Generación de Videos con LTX-2.5",
+      "summary": "",
+      "time": "64h",
+      "url": "https://huggingface.co/blog/video-trainium3"
     },
     {
       "source": "Xataka IA",
@@ -416,65 +441,43 @@
       "lang": "es",
       "cat": "Investigación",
       "content_type": "news",
-      "title": "La inseguridad se ha convertido en una condición estructural de Internet",
-      "summary": "<p> <img alt=\"La&#x20;inseguridad&#x20;se&#x20;ha&#x20;convertido&#x20;en&#x20;una&#x20;condici&#x00F3;n&#x20;estructural&#x20;de&#x20;Internet\"",
-      "time": "18h",
-      "url": "https://www.xataka.com/opinion/inseguridad-se-ha-convertido-condicion-estructural-internet"
-    },
-    {
-      "source": "Silicon España",
-      "source_type": "rss",
-      "lang": "es",
-      "cat": "Investigación",
-      "content_type": "news",
-      "title": "Black Friday: Los consumidores aceptan la IA para buscar ofertas y la rechazan para pagar",
-      "summary": "Solamente un 5 % de los compradores españoles utilizaría esta tecnología para finalizar sus compras y un 6 % le permitiría ejecutar pedidos por su cuenta.",
-      "time": "1h",
-      "url": "https://www.silicon.es/black-friday-los-consumidores-aceptan-la-ia-para-buscar-ofertas-y-la-rechazan-para-pagar-2586540"
-    },
-    {
-      "source": "Silicon España",
-      "source_type": "rss",
-      "lang": "es",
-      "cat": "Investigación",
-      "content_type": "news",
-      "title": "El 89% de los responsables de TI en España detecta el uso de IA no autorizada en sus empresas, según Nutanix",
-      "summary": "El 90% de los directivos de TI en España exige la soberanía del dato ante las brechas de seguridad y los costes de infraestructura.",
-      "time": "19h",
-      "url": "https://www.silicon.es/el-89-de-los-responsables-de-ti-en-espana-detecta-el-uso-de-ia-no-autorizada-en-sus-empresas-segun-nutanix-2586521"
-    },
-    {
-      "source": "Silicon España",
-      "source_type": "rss",
-      "lang": "es",
-      "cat": "Investigación",
-      "content_type": "news",
-      "title": "Kyndryl: “Quienes decidan ignorar esta transformación quedarán desplazados por competidores más ágiles y productivos.”",
-      "summary": "En esta entrevista, Luis Aused, CTO de Kyndryl para España y Portugal, analiza cómo la IA está transformando la evolución del núcleo tecnológico, la",
-      "time": "21h",
-      "url": "https://www.silicon.es/kyndryl-quienes-decidan-ignorar-esta-transformacion-quedaran-desplazados-por-competidores-mas-agiles-y-productivos-2586507"
+      "title": "Los chips Blackwell de Nvidia no deberían estar en China, pero han aparecido en un centro de datos de Shanghái vinculado a Alice Huang",
+      "summary": "<p> <img",
+      "time": "48h",
+      "url": "https://www.xataka.com/empresas-y-economia/chips-blackwell-nvidia-aparecen-centro-datos-shanghai-vinculado-a-alice-huang"
     },
     {
       "source": "MarkTechPost",
       "source_type": "rss",
       "lang": "en",
       "cat": "Herramientas",
-      "content_type": "news",
-      "title": "La plataforma de adopción de AI de nexos.ai pone detrás de un solo puerto de entrada de AI más de 200 modelos, con límites presupuestarios y gobernanza integrados.",
-      "summary": "<p>La plataforma de adopción de IA nexos.ai coloca más de 200 modelos detrás de una sola puerta de acceso de IA, con límites de presupuesto y gobernanza",
-      "time": "8h",
-      "url": "https://www.marktechpost.com/2026/11/26/nexos-ai-ai-gateway-200-models-governance/"
+      "content_type": "release",
+      "title": "Ant Group lanza LingSante-3.1-flash: un modelo de peso abierto MoE con 560B parámetros totales y 25B activaciones por token.",
+      "summary": "<p>El equipo Afu de Ant Group puso en código abierto LingSante-3.1-flash, un modelo de inteligencia artificial médico de tipo MoE con 560B de parámetros",
+      "time": "31h",
+      "url": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/"
     },
     {
-      "source": "MarkTechPost",
+      "source": "The Verge — AI",
       "source_type": "rss",
       "lang": "en",
       "cat": "Herramientas",
       "content_type": "news",
-      "title": "Tencent libera el código fuente de DFly2: decodificación especulativa que recicla la caché de valores escasos KV del objetivo.",
-      "summary": "Tencent ha liberado el código fuente de DFly2, un decodificador especulativo para capas de draft en modelos de atención escasa. Cada capa de draft reutiliza el",
-      "time": "8h",
-      "url": "https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models/"
+      "title": "Samsung está probando una función que cambia el ángulo de fotos que ya has tomado.",
+      "summary": "Android Authority encontró código en la beta de One UI 9.5 que hace referencia a una función llamada Recompose que podría permitir cambiar el ángulo de una",
+      "time": "22h",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+    },
+    {
+      "source": "The Verge — AI",
+      "source_type": "rss",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "news",
+      "title": "Las widgets DIY de Android son un poco de diversión codificando vibra.",
+      "summary": "Además de gestionar mi calendario, hay una cosa más a la que quiero que se dedique el AI: informarme si voy a perder el autobús. Necesito un widget. Debe",
+      "time": "50h",
+      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"
     }
   ]
 }
