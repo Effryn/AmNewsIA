@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-06",
+  "date_label": "6 de diciembre de 2026",
+  "greeting": "Buenos días, Effry",
+  "briefing": {
+    "duration_label": "2:29",
+    "script_text": "En el resumen de hoy revisamos los principales movimientos del ecosistema de IA en las últimas veinticuatro horas, con énfasis en las decisiones estratégicas de los gigantes tecnológicos y sus implicaciones globales.\n\nComenzamos con un tema que domina la agenda: OpenAI y Anthropic han anunciado públicamente que están moderando el ritmo de desarrollo en inteligencia artificial. Ambas empresas argumentan que es necesario un enfoque más cauteloso. Sin embargo, esta postura contrasta significativamente con la estrategia de China, que ha dejado claro que no tiene intención de seguir este camino de desaceleración. Este movimiento plantea interrogantes importantes sobre la competencia geopolítica en IA y los diferentes enfoques regulatorios entre potencias tecnológicas.\n\nEn conexión directa con esta noticia, OpenAI y Anthropic han identificado vulnerabilidades en los sistemas de cifrado de internet. Las compañías se han mantenido crípticas sobre los detalles, pero enfatizan que, por el momento, estas debilidades no representan una amenaza inmediata. Se trata de un hallazgo crítico que probablemente requerirá atención de la comunidad de ciberseguridad en los próximos meses.\n\nEn el frente empresarial, Amazon ha lanzado Chronos-3, un modelo de series temporales con 1.5 mil millones de parámetros que puede ser controlado mediante instrucciones en lenguaje natural. Este desarrollo amplía las aplicaciones prácticas de la IA en predicción y análisis de datos históricos, abriendo nuevas posibilidades para empresas que dependen de pronósticos precisos.\n\nPasando a cuestiones de política de contenidos, YouTube ha anunciado que demonetizará música generada por inteligencia artificial. Esta decisión refleja la creciente tensión entre creadores de contenido tradicionales y el uso de herramientas de generación automática, marcando un posicionamiento claro de la plataforma respecto a la compensación de artistas humanos.\n\nY cerramos con un tema que toca la cultura y la responsabilidad corporativa: un espacio de arte en Brooklyn ha enfrentado reacciones negativas después de albergar una fiesta navideña de Palantir. El evento ha generado debate sobre las alianzas entre empresas de tecnología y espacios culturales, especialmente considerando el perfil controversido de algunas compañías en el sector.\n\nEstos movimientos reflejan un ecosistema en transición, donde las decisiones sobre ritmo de desarrollo, seguridad, regulación y responsabilidad corporativa están redefiniendo el panorama de la inteligencia artificial.\n\nGracias por escuchar, y nos vemos mañana con más novedades del mundo de la IA."
+  },
+  "stats": {
+    "new_articles": 22,
+    "sources": 44,
+    "updated_label": "14:54"
+  },
+  "iaday": {
+    "reading_minutes": "13 min",
+    "audio_duration": "2:29",
+    "key_count": 3,
+    "papers_count": 0,
+    "repos_count": 7,
+    "videos_count": 5,
+    "impact": "Alto"
+  },
+  "thirty_seconds": [
+    "ÁreaTileCultivo/Flujo-Local-IInteligenciaArtificial",
+    "TopDeliverer/Flux-Local-Ai-Windows",
+    "Toothulcompact/Flux-Local-AI-Portátil"
+  ],
+  "articles": [
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "ÁreaTileCultivo/Flujo-Local-IInteligenciaArtificial",
+      "summary": "⭐ 76 estrellas — Flux Local Ai es un paquete portátil para Windows x64 con un overlay opcional, teclas rápidas reasignables y perfiles de configuración",
+      "time": "17h",
+      "url": "https://github.com/TileAreaNurture/Flux-Local-Ai",
+      "stars": "76"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "TopDeliverer/Flux-Local-Ai-Windows",
+      "summary": "⭐ 75 estrellas — Flux Local Ai es una distribución independiente para Windows x64 con teclas atajadas configurables, un panel en pantalla opcional y perfiles",
+      "time": "17h",
+      "url": "https://github.com/TopDeliverer/Flux-Local-Ai-Windows",
+      "stars": "75"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "Toothulcompact/Flux-Local-AI-Portátil",
+      "summary": "⭐ 75 estrellas — Flux Local Ai proporciona una distribución portátil de Windows x64 con un overlay opcional, teclas configurables y gestión de configuraciones",
+      "time": "17h",
+      "url": "https://github.com/Toothulcompact/Flux-Local-Ai-Portable",
+      "stars": "75"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "Nayan2830/Guionizador-de-Notas-de-AI-Lectura",
+      "summary": "⭐ 3 estrellas — transcripción de videos de conferencias y generación de materiales de estudio mediante el uso de Whisper, OpenRouter, BERTScore, Flask y una",
+      "time": "15h",
+      "url": "https://github.com/nayan2830/AI-Lecture-Notes-Generator",
+      "stars": "3"
+    },
+    {
+      "source": "GitHub Trending — Python",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "SoushiyansPro/video_generator_from_scratch",
+      "summary": "⭐ 1 estrella — Un generador de videos AI simple que se puede convertir fácilmente en una Bestia Transformer. (Amigable para computadoras)",
+      "time": "6h",
+      "url": "https://github.com/SoushiyansPro/video_generator_from_scratch",
+      "stars": "1"
+    },
+    {
+      "source": "GitHub Trending — Jupyter",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "Hassan-Hameed-786/ruta-autónoma-de-robots-médicos",
+      "summary": "⭐ 0 estrellas — Ruteo seguro para la recogida y entrega de un robot hospitalario autónomo en un grafo dirigido con obstáculos: comparación de BFS, DFS, Greedy",
+      "time": "4h",
+      "url": "https://github.com/Hassan-Hameed-786/autonomous-medical-robot-routing",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — Jupyter",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Investigación",
+      "content_type": "repo",
+      "title": "Hentablihamza/classic-ai-course",
+      "summary": "⭐ 0 estrellas — Un corto curso animado sobre la inteligencia artificial clásica antes del aprendizaje profundo, en 11 cuadernos Colab: búsqueda, A*, minimax,",
+      "time": "72h",
+      "url": "https://github.com/hentablihamza/classic-ai-course",
+      "stars": "0"
+    },
+    {
+      "source": "Nichonauta",
+      "source_type": "youtube",
+      "lang": "es",
+      "cat": "Videos",
+      "content_type": "video",
+      "title": "Qwen4 vs GPT 6.2 Astra ⚡ ¿Vale la PENA gastar tanto dinero?",
+      "summary": "En este video analizamos la DECEPCIÓN - Qwen4 vs GPT 6.2 Astra mediante una comparativa técnica de programación agéntica. Ponemos a prueba un modelo de pesos",
+      "time": "22h",
+      "url": "https://www.youtube.com/watch?v=gSu2fOiHb_4"
+    },
+    {
+      "source": "Gentleman Programming",
+      "source_type": "youtube",
+      "lang": "es",
+      "cat": "Videos",
+      "content_type": "video",
+      "title": "Gentle Shell ya tiene app de escritorio: nativa, gratis y open source",
+      "summary": "Gentle Shell ya tiene app de escritorio: nativa, hecha en Rust con GPUI, para macOS, Windows y Linux. Gratis y open source. Descarga:",
+      "time": "4h",
+      "url": "https://www.youtube.com/watch?v=-N9_k4_57uk"
+    },
+    {
+      "source": "Gentleman Programming",
+      "source_type": "youtube",
+      "lang": "es",
+      "cat": "Videos",
+      "content_type": "video",
+      "title": "Por qué otro modelo debería revisar tu código",
+      "summary": "Dos modelos pueden coincidir y equivocarse: corré las pruebas. Video completo en el canal. #IA #Shorts #Programación #AgentesDeIA #ModelosAbiertos",
+      "time": "ahora",
+      "url": "https://www.youtube.com/shorts/qjpgjwn7MEU"
+    },
+    {
+      "source": "Gentleman Programming",
+      "source_type": "youtube",
+      "lang": "es",
+      "cat": "Videos",
+      "content_type": "video",
+      "title": "El precio por token no te dice cuánto cuesta la tarea",
+      "summary": "En una prueba de juegos, dos modelos empataron con costos distintos. Video completo en el canal. #IA #Shorts #Programación #AgentesDeIA #ModelosAbiertos",
+      "time": "24h",
+      "url": "https://www.youtube.com/shorts/Qd1c-CrWRxM"
+    },
+    {
+      "source": "Migue Baena IA",
+      "source_type": "youtube",
+      "lang": "es",
+      "cat": "Videos",
+      "content_type": "video",
+      "title": "Claude ya no es el mismo: 10 novedades que debes conocer",
+      "summary": "🤝 Prueba Teros aquí: https://teros.ai/?utm_source=migue&amp;utm_medium=creadores&amp;utm_campaign=lanzamiento-2dic Anthropic ha lanzado 10 novedades de Claude",
+      "time": "ahora",
+      "url": "https://www.youtube.com/watch?v=WglgTMVnbqs"
+    },
+    {
+      "source": "Xataka IA",
+      "source_type": "rss",
+      "lang": "es",
+      "cat": "Modelos",
+      "content_type": "news",
+      "title": "Así he utilizado Dot de ChatGPT para organizar el amigo invisible con mis amigos. Este es el prompt que mejor me ha funcionado",
+      "summary": "<p> <img",
+      "time": "4h",
+      "url": "https://www.xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado"
+    },
+    {
+      "source": "Xataka IA",
+      "source_type": "rss",
+      "lang": "es",
+      "cat": "Modelos",
+      "content_type": "news",
+      "title": "Anthropic y OpenAI dicen haber levantado el pie del acelerador con la IA. China no quiere seguirles",
+      "summary": "<p> <img",
+      "time": "3h",
+      "url": "https://www.xataka.com/robotica-e-ia/anthropic-openai-aseguran-haber-levantado-pie-acelerador-ia-china-no-quiere-seguirles"
+    },
+    {
+      "source": "MarkTechPost",
+      "source_type": "rss",
+      "lang": "en",
+      "cat": "Industria",
+      "content_type": "release",
+      "title": "Amazon libera Chronos-3, un modelo de serie temporal de 1.5 billones dirigido por texto.",
+      "summary": "Amazon lanzó Chronos-3, una familia de modelos de base de tiempo serie con licencia Apache 2.0 que va desde 25 millones hasta 1.5 mil millones de parámetros.",
+      "time": "13h",
+      "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/"
+    },
+    {
+      "source": "Xataka IA",
+      "source_type": "rss",
+      "lang": "es",
+      "cat": "Herramientas",
+      "content_type": "news",
+      "title": "OpenAI y Anthropic se ponen crípticas con las debilidades del cifrado de internet: \"no son una amenaza inmediata\"",
+      "summary": "<p> <img",
+      "time": "9h",
+      "url": "https://www.xataka.com/seguridad/openai-anthropic-se-ponen-cripticas-debilidades-cifrado-internet-no-amenaza-inmediata"
+    },
+    {
+      "source": "MarkTechPost",
+      "source_type": "rss",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "news",
+      "title": "Sakana AI Introduce HilbNets, un Marco de Aprendizaje Profundo Geométrico Unificado",
+      "summary": "<p>Sakana AI y 4 universidades presentaron HilbNets, un marco de aprendizaje profundo geométrico donde cada punto puede llevar una función completa. Los GCNs,",
+      "time": "26h",
+      "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/"
+    },
+    {
+      "source": "The Verge — AI",
+      "source_type": "rss",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "news",
+      "title": "YouTube está desmonetizando la música generada por IA",
+      "summary": "YouTube está desmonetizando la música generada por IA en todas sus plataformas. Este movimiento se produce después de que otras plataformas de streaming,",
+      "time": "1h",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+    },
+    {
+      "source": "OpenAI Blog",
+      "source_type": "rss",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "news",
+      "title": "Declaración conjunta de OpenAI y Anthropic sobre avances recientes en criptografía",
+      "summary": "OpenAI y Anthropic informan debilidades en algunas criptografía utilizadas en línea y apoyan un mayor adopción de las normas post-cuantísticas de NIST, las",
+      "time": "32h",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
+      "source": "The Verge — AI",
+      "source_type": "rss",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "news",
+      "title": "Un espacio de arte en Brooklyn enfrenta críticas después de albergar una fiesta de Navidad de Palantir.",
+      "summary": "Pioneer Works, un espacio de arte sin fines de lucro en Red Hook, Brooklyn, está enfrentando una fuerte reacción negativa y ha tenido que pedir disculpas",
+      "time": "19h",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
+    },
+    {
+      "source": "The Verge — AI",
+      "source_type": "rss",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "news",
+      "title": "OpenAI y Anthropic encontraron 'debilidades' en la criptografía de internet",
+      "summary": "OpenAI y Anthropic emitieron un comunicado conjunto en el que señalaron que habían identificado separadamente debilidades en la criptografía que subyace a la",
+      "time": "22h",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+    },
+    {
+      "source": "The Verge — AI",
+      "source_type": "rss",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "news",
+      "title": "Cómo entrenar a tu robot, con Oliver Cameron, CEO de Odyssey",
+      "summary": "Tenemos un episodio divertido de Decoder hoy — una grabación en vivo que hicimos en la conferencia AWS re:Invent con Oliver Cameron. Él es el CEO de Odyssey,",
+      "time": "26h",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+    }
+  ]
+}
