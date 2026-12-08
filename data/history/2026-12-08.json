@@ -3,29 +3,77 @@
   "date_label": "8 de diciembre de 2026",
   "greeting": "Buenos días, Effry",
   "briefing": {
-    "duration_label": "—",
-    "script_text": ""
+    "duration_label": "1:57",
+    "script_text": "En el resumen de hoy destacamos una transformación fundamental en el mercado de la inteligencia artificial: la potencia bruta ha dejado de ser el único factor decisivo. Según Xataka IA, los modelos actuales son ya tan competentes que el verdadero diferenciador es ahora el coste por tarea. Esto marca un punto de inflexión donde la eficiencia económica prevalece sobre las carreras de capacidades puras.\n\nEn cuanto a movimientos empresariales, OpenAI ha anunciado la expansión de acceso a sus modelos a través de Millennium, ampliando su ecosistema de partners. Por su parte, Hugging Face ha reforzado la seguridad de su plataforma implementando SSH post-cuántico en el Hub, anticipándose a futuras amenazas criptográficas.\n\nDesde el sector empresarial español, GFT Technologies ha lanzado una solución dedicada a la gobernanza de inteligencia artificial, respondiendo a la creciente demanda regulatoria. VASS, por su lado, ha presentado su plan estratégico hasta 2030, posicionándose en la transformación digital a largo plazo. En paralelo, desde Silicon España alertan sobre los sistemas agénticos como la próxima frontera del riesgo en terceros, un tema crítico para cualquier organización que implemente IA autónoma.\n\nEn el frente legal, el New York Times ha demandado a SpaceX por infracción de derechos de autor relacionada con Grok, el modelo de IA de la compañía. Este litigio refleja la tensión creciente entre desarrolladores de IA y propietarios de contenido.\n\nFinalmente, un dato curioso del mercado laboral: los profesionales del sector público han sido los que mejor se han adaptado al teletrabajo, según análisis de Silicon España.\n\nEn conclusión, el panorama actual muestra a la IA en una fase de maduración donde la sostenibilidad económica y la gobernanza cobran protagonismo sobre la carrera tecnológica pura. La industria se reposiciona hacia modelos más responsables y eficientes.\n\nGracias por escuchar, y nos vemos mañana con más novedades del mundo de la IA."
   },
   "stats": {
-    "new_articles": 86,
+    "new_articles": 129,
     "sources": 44,
-    "updated_label": "12:46"
+    "updated_label": "12:51"
   },
   "iaday": {
-    "reading_minutes": "52 min",
-    "audio_duration": "—",
+    "reading_minutes": "77 min",
+    "audio_duration": "1:57",
     "key_count": 3,
-    "papers_count": 59,
-    "repos_count": 11,
-    "videos_count": 2,
+    "papers_count": 67,
+    "repos_count": 44,
+    "videos_count": 4,
     "impact": "Alto"
   },
   "thirty_seconds": [
-    "Ichaima/ClarifAI",
-    "LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction",
-    "Designer-Mohamed-Abbas/CaseFlow-AI-Intelligent-Design-Case-Study-Generator"
+    "Adarsharyamaan15/autonomous-clipping-bot",
+    "Lakshana-IK/AI_Business_Intelligence",
+    "Radhikajoshi12/NeuroHire_AI"
   ],
   "articles": [
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "repo",
+      "title": "Adarsharyamaan15/autonomous-clipping-bot",
+      "summary": "⭐ 0 estrellas — Local-first AI video production studio featuring intelligent clipping, narrated video generation, motion graphics, Claude, Ollama and MCP",
+      "time": "6h",
+      "url": "https://github.com/adarsharyamaan15/autonomous-clipping-bot",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "repo",
+      "title": "Lakshana-IK/AI_Business_Intelligence",
+      "summary": "⭐ 0 estrellas — AI-Powered Business Intelligence & Decision Intelligence Platform featuring SQL analytics, machine learning forecasting, RAG-based PDF chatbot,",
+      "time": "7h",
+      "url": "https://github.com/Lakshana-IK/AI_Business_Intelligence",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "repo",
+      "title": "Radhikajoshi12/NeuroHire_AI",
+      "summary": "⭐ 0 estrellas — An AI-powered recruitment intelligence platform that analyzes resumes against job descriptions, evaluates skill gaps, explores GitHub profiles,",
+      "time": "1h",
+      "url": "https://github.com/Radhikajoshi12/NeuroHire_AI",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "repo",
+      "title": "GladwynL/AI-Route-Planning-Agent",
+      "summary": "⭐ 0 estrellas — UCS vs Greedy Best-First vs A* route planning on seeded campus maps: from-scratch Python search, offline dashboard and a 15,600-run experiment.",
+      "time": "13h",
+      "url": "https://github.com/gladwynL/AI-Route-Planning-Agent",
+      "stars": "0"
+    },
     {
       "source": "GitHub Trending — IA",
       "source_type": "github",
@@ -50,6 +98,42 @@
       "url": "https://huggingface.co/papers/2612.11071"
     },
     {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "repo",
+      "title": "Kinjalsavaliya263/QueryGenie",
+      "summary": "⭐ 0 estrellas — AI-powered natural language to SQL assistant using Google Gemini, Python, Streamlit and SQLite.",
+      "time": "11h",
+      "url": "https://github.com/kinjalsavaliya263/QueryGenie",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "repo",
+      "title": "Lucasquinty/ataxx-ai",
+      "summary": "⭐ 0 estrellas — Ataxx game AI in C99: alpha-beta pruning, AVL transposition table, plugin-based agent harness",
+      "time": "ahora",
+      "url": "https://github.com/lucasquinty/ataxx-ai",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "repo",
+      "title": "Hugo-Freitas-EI/AI-Route-Search-OCR-LLM",
+      "summary": "⭐ 0 estrellas — Route search between Portuguese cities (UCS, DLS, Greedy, A*) with licence-plate OCR login (fast-alpr) and local LLM tourist info (Ollama).",
+      "time": "1h",
+      "url": "https://github.com/Hugo-Freitas-EI/AI-Route-Search-OCR-LLM",
+      "stars": "0"
+    },
+    {
       "source": "GitHub Trending — Python",
       "source_type": "github",
       "lang": "en",
@@ -69,8 +153,80 @@
       "content_type": "repo",
       "title": "Soumyadip-gole/ShakeLLMpeare",
       "summary": "⭐ 0 estrellas — This is my experiment to turn Qwen3-4B-Instruct-2507 into a model that answers questions in language inspired by Shakespeare.",
-      "time": "92h",
+      "time": "93h",
       "url": "https://github.com/Soumyadip-gole/ShakeLLMpeare",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "repo",
+      "title": "OsamaQwa/lames-agentos",
+      "summary": "⭐ 11 estrellas — An open-source AI workforce OS to build, manage, and customize AI agent teams for research, lead generation, task automation, and business",
+      "time": "2h",
+      "url": "https://github.com/OsamaQwa/lames-agentos",
+      "stars": "11"
+    },
+    {
+      "source": "GitHub Trending — Jupyter",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "Bneelkamal/ml-and-ai-foundations",
+      "summary": "⭐ 0 estrellas — Classical AI search/CSP solvers and applied Machine Learning pipelines in Python",
+      "time": "72h",
+      "url": "https://github.com/bneelkamal/ml-and-ai-foundations",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "repo",
+      "title": "Varshakannan3100-cloud/ai-lead-management-qualification-system",
+      "summary": "⭐ 1 estrellas — A Dockerized AI-powered lead management and qualification system featuring local LLM inference, deterministic scoring, PostgreSQL persistence,",
+      "time": "8h",
+      "url": "https://github.com/varshakannan3100-cloud/ai-lead-management-qualification-system",
+      "stars": "1"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "repo",
+      "title": "ForOppdrag/oppdrag-llm-calculator",
+      "summary": "⭐ 0 estrellas — Science-backed GPU memory calculator for local LLM inference. Built by Oppdrag.tech.",
+      "time": "ahora",
+      "url": "https://github.com/ForOppdrag/oppdrag-llm-calculator",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "R-behera/production-ai-observability-20261208",
+      "summary": "⭐ 0 estrellas — An observability pipeline that classifies AI trace failures and produces release-ready reliability reports.",
+      "time": "12h",
+      "url": "https://github.com/R-behera/production-ai-observability-20261208",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "repo",
+      "title": "Ohaiibuzzle/Polygons",
+      "summary": "⭐ 0 estrellas — A local AI agent app for Android devices. Accelerated using Qualcomm Hexagon",
+      "time": "7h",
+      "url": "https://github.com/ohaiibuzzle/Polygons",
       "stars": "0"
     },
     {
@@ -170,6 +326,268 @@
       "stars": "0"
     },
     {
+      "source": "Hugging Face — Daily Papers",
+      "source_type": "huggingface",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "paper",
+      "title": "Is AI Interpretability Out of Control? Mapping and Auditing Methodological Risks",
+      "summary": "AI interpretability has a false-positive problem: its methods can yield convincing explanations even for untrained networks. While recent work has documented",
+      "time": "68h",
+      "url": "https://huggingface.co/papers/2612.10031"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "A220man/prism-observatory-144",
+      "summary": "⭐ 2 estrellas — Ryan Vo | Work in progress: prism-observatory-144",
+      "time": "4h",
+      "url": "https://github.com/A220man/prism-observatory-144",
+      "stars": "2"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "A220man/beacon-console-145",
+      "summary": "⭐ 2 estrellas — Ryan Vo | Work in progress: beacon-console-145",
+      "time": "2h",
+      "url": "https://github.com/A220man/beacon-console-145",
+      "stars": "2"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "RamzesX/ExperimentFailedSuccessfully",
+      "summary": "⭐ 0 estrellas — Science, mathematics, low-level systems, sci-fi culture, and the beauty of imperfection — essays & companion archive for Experiment Failed",
+      "time": "5h",
+      "url": "https://github.com/RamzesX/ExperimentFailedSuccessfully",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "Juanpablozunigahidalgo/pitboard",
+      "summary": "⭐ 0 estrellas — Shift task board for a fictional open-pit mine desk, with plain-language capture and a local model fallback.",
+      "time": "4h",
+      "url": "https://github.com/juanpablozunigahidalgo/pitboard",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "YunishaBasnet/global-ai-adoption-analysis",
+      "summary": "⭐ 0 estrellas — Interactive Tableau dashboard analyzing global AI adoption, workforce impact, consumer trust, revenue growth, and industry trends from",
+      "time": "9h",
+      "url": "https://github.com/YunishaBasnet/global-ai-adoption-analysis",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Investigación",
+      "content_type": "repo",
+      "title": "Chadsellers-24-7-365/ms-ai-ml-coursework",
+      "summary": "⭐ 0 estrellas — Academic coursework (not professional work): M.S. Artificial Intelligence & Machine Learning, Colorado State University Global, 2023–2025",
+      "time": "6h",
+      "url": "https://github.com/chadsellers-24-7-365/ms-ai-ml-coursework",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "MoeinMavini/Siasatname",
+      "summary": "⭐ 0 estrellas — An AI assistant based on The Book of Government, or, Rules for Kings (Siyāsat-nāma)",
+      "time": "9h",
+      "url": "https://github.com/MoeinMavini/Siasatname",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "Olloffgit/olloffgit.github.io",
+      "summary": "⭐ 0 estrellas — Professional portfolio | Network Automation, Infrastructure as Code & AI-assisted Engineering",
+      "time": "2h",
+      "url": "https://github.com/olloffgit/olloffgit.github.io",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "Appibly-Limited/.github",
+      "summary": "⭐ 0 estrellas — Official public repository for Appibly Limited, an independent UK digital product studio specialising in web and app development, low-code",
+      "time": "4h",
+      "url": "https://github.com/Appibly-Limited/.github",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Industria",
+      "content_type": "repo",
+      "title": "Donam1209/donam1209",
+      "summary": "⭐ 0 estrellas — NAM.DO — Electrical & Automation Engineer | Industrial Control Systems, Engineering Software & AI Integration",
+      "time": "2h",
+      "url": "https://github.com/donam1209/donam1209",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "Sn6xx/FAHEM",
+      "summary": "⭐ 0 estrellas — An NFC-enabled smart assistant that simplifies access to customer support.",
+      "time": "11h",
+      "url": "https://github.com/sn6xx/FAHEM",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "Raven-Vitos/EduLens-AI",
+      "summary": "⭐ 0 estrellas — Explainable AI-powered educational analytics and personalized learning recommendations based on deterministic knowledge assessment.",
+      "time": "8h",
+      "url": "https://github.com/Raven-Vitos/EduLens-AI",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "HDLDD/era-of-spiritual-self-consistency",
+      "summary": "⭐ 0 estrellas — 文明论著：当物质稀缺、时间有限、肉体脆弱三条公理被击穿之后，人类精神如何获得自洽的条件。中英双语全文。Civilizational theory on what it takes for the human mind to become self-consistent once the",
+      "time": "3h",
+      "url": "https://github.com/HDLDD/era-of-spiritual-self-consistency",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "3497157995-ux/ddxplus-knowledge-dx",
+      "summary": "⭐ 0 estrellas — DDXPlus 疾病诊断知识表达实验：从零实现贝叶斯网络（CPT + 变量消元）与 ID3 决策树，纯前端可解释诊断系统",
+      "time": "4h",
+      "url": "https://github.com/3497157995-ux/ddxplus-knowledge-dx",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "Thanuja-reddy06/FruitSense-AI",
+      "summary": "⭐ 0 estrellas — AI-powered fruit ripeness detection using dual YOLOv8 models, live camera analysis and an interactive Flask dashboard.",
+      "time": "6h",
+      "url": "https://github.com/thanuja-reddy06/FruitSense-AI",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "ForOppdrag/oppdrag-research",
+      "summary": "⭐ 0 estrellas — Oppdrag.tech Applied Research Lab - Artificial Intelligence, Data Science and Software Engineering.",
+      "time": "2h",
+      "url": "https://github.com/ForOppdrag/oppdrag-research",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Investigación",
+      "content_type": "repo",
+      "title": "Ziggkaizen/machine-learning-lab",
+      "summary": "⭐ 0 estrellas — Educational machine learning experiments and visualizations.",
+      "time": "3h",
+      "url": "https://github.com/ziggkaizen/machine-learning-lab",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "Preyanshisoni/preyanshisoni",
+      "summary": "⭐ 0 estrellas — Full Stack Developer exploring AI-powered applications",
+      "time": "3h",
+      "url": "https://github.com/preyanshisoni/preyanshisoni",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "LisandruZuccarelli/ultimate-tic-tac-toe-ai",
+      "summary": "⭐ 0 estrellas — C++17 AI for Ultimate Tic-Tac-Toe: minimax, alpha-beta pruning and iterative deepening under a time limit.",
+      "time": "4h",
+      "url": "https://github.com/LisandruZuccarelli/ultimate-tic-tac-toe-ai",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "Yolin9202002-rgb/ai-assisted-professional-development",
+      "summary": "⭐ 0 estrellas — Adaptive interviews, professional knowledge modeling, capability mapping and visual reports for personal professional development. Amplifying",
+      "time": "10h",
+      "url": "https://github.com/yolin9202002-rgb/ai-assisted-professional-development",
+      "stars": "0"
+    },
+    {
+      "source": "Hugging Face — Daily Papers",
+      "source_type": "huggingface",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "paper",
+      "title": "MGraph: A Multi-Level Graph-Based System for Observing, Diagnosing, and Simulating Large-Scale LLM Training",
+      "summary": "In large-scale LLM training, distributed synchronization and concurrent streams obscure what truly limits end-to-end performance: delays propagate across",
+      "time": "44h",
+      "url": "https://huggingface.co/papers/2612.11421"
+    },
+    {
       "source": "arXiv — cs.AI",
       "source_type": "arxiv",
       "lang": "en",
@@ -248,6 +666,17 @@
       "url": "https://huggingface.co/papers/2612.11620"
     },
     {
+      "source": "Hugging Face — Daily Papers",
+      "source_type": "huggingface",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "paper",
+      "title": "Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models",
+      "summary": "Generative models have shown promise in constructing interactive world. However, these worlds can appear visually plausible and exhibit desired outcomes",
+      "time": "212h",
+      "url": "https://huggingface.co/papers/2611.40749"
+    },
+    {
       "source": "arXiv — cs.AI",
       "source_type": "arxiv",
       "lang": "en",
@@ -280,6 +709,39 @@
       "summary": "Recovering coherent 3D surfaces from multi-view images is a fundamental task in computer vision. Existing visual geometry transformers produce redundant and",
       "time": "44h",
       "url": "https://huggingface.co/papers/2612.10398"
+    },
+    {
+      "source": "Hugging Face — Daily Papers",
+      "source_type": "huggingface",
+      "lang": "en",
+      "cat": "Investigación",
+      "content_type": "paper",
+      "title": "The Illusion of Success: Why Valid Demonstrations Break Visuomotor Policies",
+      "summary": "Task success is the standard filter for keeping robot demonstrations. Yet successful demonstrations can still make strong visuomotor policies freeze in place",
+      "time": "44h",
+      "url": "https://huggingface.co/papers/2612.10781"
+    },
+    {
+      "source": "Hugging Face — Daily Papers",
+      "source_type": "huggingface",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "paper",
+      "title": "What Do Converging Representations Share? A Channel-Theoretic Content Decomposition of Cross-Modal Alignment",
+      "summary": "The Platonic Representation Hypothesis holds that the representations of models trained on different modalities converge, as scale grows, toward a shared model",
+      "time": "116h",
+      "url": "https://huggingface.co/papers/2612.08354"
+    },
+    {
+      "source": "Hugging Face — Daily Papers",
+      "source_type": "huggingface",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "paper",
+      "title": "Drawing What Multimodal Models See Reveals What They Miss",
+      "summary": "What does a multimodal model miss when it looks at an image? We introduce Visual Self-Interpretation, which uses a unified multimodal model's image generation",
+      "time": "68h",
+      "url": "https://huggingface.co/papers/2612.09390"
     },
     {
       "source": "arXiv — cs.AI",
@@ -327,6 +789,28 @@
       "url": "https://huggingface.co/papers/2612.11602"
     },
     {
+      "source": "Hugging Face — Daily Papers",
+      "source_type": "huggingface",
+      "lang": "en",
+      "cat": "Investigación",
+      "content_type": "paper",
+      "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+      "summary": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew.",
+      "time": "44h",
+      "url": "https://huggingface.co/papers/2612.11691"
+    },
+    {
+      "source": "Hugging Face — Daily Papers",
+      "source_type": "huggingface",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "paper",
+      "title": "DemoShift-Bench: Are In-Context Learning Robot Policies Ready Beyond Curated Demonstrations?",
+      "summary": "In-context learning (ICL) enables robot policies to perform unseen tasks from a human demonstration video without task-specific training. Existing evaluations",
+      "time": "92h",
+      "url": "https://huggingface.co/papers/2612.08887"
+    },
+    {
       "source": "arXiv — cs.AI",
       "source_type": "arxiv",
       "lang": "en",
@@ -334,7 +818,7 @@
       "content_type": "paper",
       "title": "SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics",
       "summary": "Quantitative equity research increasingly requires company characteristics defined by complex semantic conditions, for example material adoption of generative",
-      "time": "20h",
+      "time": "21h",
       "url": "https://arxiv.org/abs/2612.11667v1",
       "arxiv": "2612.11667v1"
     },
@@ -370,6 +854,17 @@
       "summary": "A code world model keeps its world as code and renders it with a video model through a proxy of depth and semantic classes. Structure persists in the code, but",
       "time": "140h",
       "url": "https://huggingface.co/papers/2612.06486"
+    },
+    {
+      "source": "Hugging Face — Daily Papers",
+      "source_type": "huggingface",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "paper",
+      "title": "Inspiration Sliders: Exploring Inspiration with Training-Free Image Editing",
+      "summary": "Inspiration is a catalyst for creativity, as novel ideas often originate from existing sources. However, translating influences into concrete visual creations",
+      "time": "44h",
+      "url": "https://huggingface.co/papers/2612.11002"
     },
     {
       "source": "arXiv — cs.AI",
@@ -475,7 +970,7 @@
       "content_type": "paper",
       "title": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
       "summary": "Beyond scaling individual model capacity, we investigate scaling intelligence through learned organization, coordination, and collective adaptation.",
-      "time": "20h",
+      "time": "21h",
       "url": "https://arxiv.org/abs/2612.11675v1",
       "arxiv": "2612.11675v1"
     },
@@ -545,21 +1040,9 @@
       "lang": "en",
       "cat": "Investigación",
       "content_type": "paper",
-      "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
-      "summary": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew.",
-      "time": "20h",
-      "url": "https://arxiv.org/abs/2612.11691v1",
-      "arxiv": "2612.11691v1"
-    },
-    {
-      "source": "arXiv — cs.AI",
-      "source_type": "arxiv",
-      "lang": "en",
-      "cat": "Investigación",
-      "content_type": "paper",
       "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
       "summary": "In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper",
-      "time": "20h",
+      "time": "21h",
       "url": "https://arxiv.org/abs/2612.11677v1",
       "arxiv": "2612.11677v1"
     },
@@ -607,7 +1090,7 @@
       "content_type": "paper",
       "title": "QuestSeg: Learning to Ask and Answer for Reasoning Segmentation Through Self-Evolution",
       "summary": "Reasoning segmentation requires models to infer targets from implicit user intent and generate pixel-level masks, but the scarcity of high-quality annotations",
-      "time": "20h",
+      "time": "21h",
       "url": "https://arxiv.org/abs/2612.11670v1",
       "arxiv": "2612.11670v1"
     },
@@ -751,7 +1234,7 @@
       "content_type": "paper",
       "title": "Learning One Decision Tree Across Survival Prediction Horizons",
       "summary": "Survival predictions are often reported at several future times, raising a practical question: can separate decision trees fitted at each prediction horizon be",
-      "time": "20h",
+      "time": "21h",
       "url": "https://arxiv.org/abs/2612.11676v1",
       "arxiv": "2612.11676v1"
     },
@@ -763,7 +1246,7 @@
       "content_type": "paper",
       "title": "MYCELIUM: Communication-Aware Rollout for GPS-Denied Drone Search Under the Canopy",
       "summary": "Drones that fly under dense canopy to see a lost person lose satellite navigation, and foliage absorbs their radio, so searching and communicating become one",
-      "time": "20h",
+      "time": "21h",
       "url": "https://arxiv.org/abs/2612.11671v1",
       "arxiv": "2612.11671v1"
     },
@@ -852,6 +1335,17 @@
       "arxiv": "2612.11655v1"
     },
     {
+      "source": "Gentleman Programming",
+      "source_type": "youtube",
+      "lang": "es",
+      "cat": "Videos",
+      "content_type": "video",
+      "title": "Cómo usar bien la IA sin ser programador: curso completo desde cero",
+      "summary": "Curso de IA para no programadores | Aprendé a usar bien los agentes de IA: convertí una tarea tuya en un pedido claro y comprobá si funcionó. Arrancamos de",
+      "time": "1h",
+      "url": "https://www.youtube.com/watch?v=JcmNuLGY0p4"
+    },
+    {
       "source": "Nichonauta",
       "source_type": "youtube",
       "lang": "es",
@@ -872,6 +1366,17 @@
       "summary": "Probá el mismo encargo y cambiá un agente a la vez. Video completo en el canal. #IA #Shorts #Programación #AgentesDeIA #ModelosAbiertos",
       "time": "22h",
       "url": "https://www.youtube.com/shorts/7nWIt97ldoM"
+    },
+    {
+      "source": "Two Minute Papers",
+      "source_type": "youtube",
+      "lang": "en",
+      "cat": "Videos",
+      "content_type": "video",
+      "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 Qwen 4 35B is available here: https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "time": "1h",
+      "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk"
     },
     {
       "source": "Xataka IA",
@@ -914,7 +1419,7 @@
       "content_type": "news",
       "title": "A web app for running live transcription through Cohere Transcribe 2",
       "summary": "<p>Cohere <a href=\"https://cohere.com/blog/transcribe-2\">released their new Transcribe 2 family</a> of speech-to-text models this morning - two models, one",
-      "time": "17h",
+      "time": "18h",
       "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
     },
     {
