@@ -3,29 +3,65 @@
   "date_label": "23 de diciembre de 2026",
   "greeting": "Buenos días, Effry",
   "briefing": {
-    "duration_label": "—",
-    "script_text": "En el resumen de hoy nos enfrentamos a un panorama complejo donde la geopolítica, la seguridad y la consolidación industrial redefinen el ecosistema de la inteligencia artificial.\n\nComencemos con la carrera global de chips. China ha quedado fuera del acceso a los mejores procesadores de Nvidia debido a las restricciones estadounidenses, así que está pivotando hacia soluciones domésticas. Mientras tanto, Mistral, la startup francesa que aspira a competir con los gigantes, ha encontrado su estrategia diferenciadora: apostar por la tecnología europea. Su alianza con instituciones como el CERN y ASML les posiciona como alternativa regional, demostrando que no siempre hace falta tener el presupuesto de OpenAI o Google para ser relevante.\n\nEn el frente empresarial, OpenAI ha lanzado una versión especializada de ChatGPT para servicios financieros, potenciada con su modelo GPT-6.3 Astra, ampliando su penetración en sectores verticales críticos. Por su parte, Google DeepMind ha puesto el foco en la seguridad, presentando soluciones de supervisión en tiempo real para agentes de IA, reconociendo que la autonomía de estos sistemas exige nuevos mecanismos de control.\n\nPero hay una sombra sobre todo esto. Varios expertos advierten que la IA está empezando a \"enshitificarse\" —es decir, a degradarse en calidad y utilidad— y Grammarly acaba de llegar a un acuerdo legal con autores que denunciaban el uso no autorizado de sus obras para entrenar sistemas de IA. Esto nos lleva directamente al verdadero problema del momento: la seguridad.\n\nLos ciberataques están alcanzando niveles récord. El grupo de ransomware Citrus ya está aprovechando IA para sofisticar sus ataques, mientras que expertos advierten que hasta 2027, las soluciones de IA aplicadas a seguridad empeorarán antes de mejorar. Es el clásico dilema: mientras la IA se convierte en arma defensiva, también potencia a los atacantes. Por eso desde Google DeepMind insisten en la necesidad de supervisión en tiempo real de agentes autónomos.\n\nEn la periferia, TP-Link Systems se rebrand como Arqorem, posiblemente buscando diferenciarse en un mercado saturado, mientras The Verge reporta sobre dispositivos emergentes como teléfonos de 99 dólares con sistemas operativos experimentales.\n\nEl mensaje de fondo es claro: estamos en un momento de bifurcación. Por un lado, consolidación de poder en manos de pocos actores globales; por otro, emergencia de alternativas regionales y especializadas. Y por debajo, una carrera por la seguridad donde el riesgo crece más rápido que las soluciones.\n\nGracias por escuchar, y nos vemos mañana con más novedades del mundo de la IA."
+    "duration_label": "2:31",
+    "script_text": "En el resumen de hoy destacamos una agenda muy intensa en seguridad, geopolítica tecnológica y consolidación empresarial en el sector de la inteligencia artificial.\n\n**Comencemos por la estrategia competitiva:** Mistral demuestra que no es necesario competir dólar a dólar con OpenAI o Google. La startup francesa está apostando por diferenciarse a través de asociaciones clave en Europa, estableciendo colaboraciones con instituciones como el CERN y trabajando junto a ASML. Esta aproximación regional y colaborativa marca un contraste importante en la forma en que se estructura la carrera por la IA global.\n\n**En materia de ciberseguridad, los datos son alarmantes:** Hemos visto en las últimas 24 horas un panorama preocupante. Primero, llegamos a cifras récord de hackeos en dos meses, poniendo en jaque nuestros datos personales. En segunda instancia, Citrus representa una nueva generación de amenazas: se trata de un grupo de ransomware que está aprovechando precisamente la IA para perfeccionar sus ataques. Y hay más: podemos seguir en tiempo real el llamado \"calendario de hackviento\" con los ciberataques específicos en España durante este mes de diciembre. Según los expertos consultados, la perspectiva es incluso más oscura: en 2027, la IA aplicada a la seguridad va a empeorar antes de mejorar. Esto significa que los delincuentes cibernéticos evolucionarán más rápido que nuestras defensas.\n\n**En el terreno corporativo:** SAP ha iniciado conversaciones para adquirir Pigment, una operación que probablemente refuerce las capacidades de analytics impulsadas por IA. Mientras tanto, TP-Link Systems ha rebrandizado completamente, ahora como Arqorem.\n\n**Y en dispositivos y privacidad:** Tenemos novedades sobre un teléfono de apenas 99 dólares con un sistema operativo codificable por vibraciones, una propuesta interesante para dispositivos de ultra-bajo costo. Pero no todo es prometedor: Meta está enfrentando críticas serias sobre la privacidad en sus gafas inteligentes. Los expertos advierten que la compañía no está siendo transparente sobre cómo gestiona los datos capturados por estos dispositivos.\n\nFinalmente, en infraestructura: D-Link y QNAP introducen nuevos productos de conectividad y almacenamiento de alta densidad, reforzando el ecosistema de hardware especializado.\n\nLa tónica general es clara: mientras la IA avanza en capacidades, también lo hacen sus riesgos. La seguridad y la privacidad seguirán siendo temas centrales en 2024.\n\nGracias por escuchar, y nos vemos mañana con más novedades del mundo de la IA."
   },
   "stats": {
-    "new_articles": 123,
+    "new_articles": 145,
     "sources": 44,
-    "updated_label": "10:35"
+    "updated_label": "10:41"
   },
   "iaday": {
-    "reading_minutes": "74 min",
-    "audio_duration": "—",
+    "reading_minutes": "87 min",
+    "audio_duration": "2:31",
     "key_count": 3,
     "papers_count": 58,
-    "repos_count": 13,
+    "repos_count": 33,
     "videos_count": 11,
     "impact": "Alto"
   },
   "thirty_seconds": [
-    "Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment",
-    "Nishitha1818/context-expiry",
-    "THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules"
+    "AltintasMehmet/AIcourse",
+    "Jonathanprogram2/CodeOps-AI",
+    "Sidartaoss/assistente-ia-suporte-erp"
   ],
   "articles": [
+    {
+      "source": "GitHub Trending — Python",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "repo",
+      "title": "AltintasMehmet/AIcourse",
+      "summary": "⭐ 1 estrellas — A comprehensive AI course from zero to advanced: mathematics, machine learning, deep learning, training your own GPT, RAG, agents, MLOps and",
+      "time": "39h",
+      "url": "https://github.com/AltintasMehmet/AIcourse",
+      "stars": "1"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "repo",
+      "title": "Jonathanprogram2/CodeOps-AI",
+      "summary": "⭐ 0 estrellas — AI-powered software engineering automation platform featuring 14 n8n workflows, local LLM orchestration, GitHub MCP integration, Docker-based",
+      "time": "9h",
+      "url": "https://github.com/jonathanprogram2/CodeOps-AI",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "repo",
+      "title": "Sidartaoss/assistente-ia-suporte-erp",
+      "summary": "⭐ 0 estrellas — Assistente de suporte técnico para sistemas ERP com Inteligência Artificial e RAG (Retrieval-Augmented Generation), desenvolvido em Python com",
+      "time": "13h",
+      "url": "https://github.com/sidartaoss/assistente-ia-suporte-erp",
+      "stars": "0"
+    },
     {
       "source": "Hugging Face — Daily Papers",
       "source_type": "huggingface",
@@ -43,9 +79,33 @@
       "lang": "en",
       "cat": "Modelos",
       "content_type": "repo",
+      "title": "Coolriversync/mirascope",
+      "summary": "⭐ 7 estrellas — Mirascope gives developers a Python toolkit for building LLM applications, with prompt templating and structured response parsing that work the",
+      "time": "14h",
+      "url": "https://github.com/coolriversync/mirascope",
+      "stars": "7"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "repo",
+      "title": "MohammadKhairJaradat/42-irbid-ai-ml-track",
+      "summary": "⭐ 0 estrellas — 42 Irbid AI & Machine Learning track — AI fundamentals, Python modules (00-09), and Agentic AI exercises (0x0-2x0).",
+      "time": "1h",
+      "url": "https://github.com/MohammadKhairJaradat/42-irbid-ai-ml-track",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "repo",
       "title": "Nishitha1818/context-expiry",
       "summary": "⭐ 2 estrellas — A lightweight tool that keeps coding agent instructions from going stale.",
-      "time": "46h",
+      "time": "47h",
       "url": "https://github.com/nishitha1818/context-expiry",
       "stars": "2"
     },
@@ -76,11 +136,59 @@
       "source": "GitHub Trending — IA",
       "source_type": "github",
       "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "Srikanthdindakurti/serenity",
+      "summary": "⭐ 1 estrellas — Vedic and KP astrology web app: birth charts, dasha timing, PDF reports and AI readings. Python, FastAPI.",
+      "time": "6h",
+      "url": "https://github.com/srikanthdindakurti/serenity",
+      "stars": "1"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "repo",
+      "title": "Aytugefeakgul2525-web/ScreenLens",
+      "summary": "⭐ 1 estrellas — A seamless, frameless desktop assistant that reads your screen on demand and answers in seconds—completely free and powered by the Google",
+      "time": "4h",
+      "url": "https://github.com/aytugefeakgul2525-web/ScreenLens",
+      "stars": "1"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "repo",
+      "title": "Shubhhh10/Relay",
+      "summary": "⭐ 0 estrellas — Developer research platform with ML-based intent classification, BM25 document retrieval, automated tool orchestration and live GitHub and PyPI",
+      "time": "5h",
+      "url": "https://github.com/shubhhh10/Relay",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "repo",
+      "title": "Andres-PC3901/SensiLLM",
+      "summary": "⭐ 0 estrellas — An experimental framework for sensitivity-aware LLM pruning using weight magnitude, input activation, and Fisher-inspired output sensitivity.",
+      "time": "6h",
+      "url": "https://github.com/Andres-PC3901/SensiLLM",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
       "cat": "Modelos",
       "content_type": "repo",
       "title": "Jjiantong/ElasticKV",
       "summary": "⭐ 3 estrellas — [ICLR 2027] Does Execution Require Target KV Fidelity? A Mixed-Fidelity KV Runtime for LLM Serving",
-      "time": "55h",
+      "time": "56h",
       "url": "https://github.com/jjiantong/ElasticKV",
       "stars": "3"
     },
@@ -114,9 +222,57 @@
       "lang": "en",
       "cat": "Herramientas",
       "content_type": "repo",
+      "title": "Marina-kaya2000/litserve",
+      "summary": "⭐ 4 estrellas — LitServe is a Python serving engine that wraps ML models in FastAPI and handles batching, streaming, and GPU workers behind one endpoint.",
+      "time": "14h",
+      "url": "https://github.com/marina-kaya2000/litserve",
+      "stars": "4"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Modelos",
+      "content_type": "repo",
+      "title": "Pixelgood8656/devika",
+      "summary": "⭐ 3 estrellas — For developers who want a local AI coding agent, Devika runs on Windows and breaks natural language tasks into steps it plans, writes, and",
+      "time": "14h",
+      "url": "https://github.com/pixelgood8656/devika",
+      "stars": "3"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "Maryamarsha/ScamShield-AI",
+      "summary": "⭐ 0 estrellas — An intelligent multi-category scam detection system using Machine Learning, NLP, Scikit-learn Pipelines, GridSearchCV and hybrid rule-based",
+      "time": "4h",
+      "url": "https://github.com/Maryamarsha/ScamShield-AI",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "Qjz0306/recursive-ai-development",
+      "summary": "⭐ 0 estrellas — When should AI tools build their successors? Explore the trade-off between improving a tool and doing science under time and compute limits.",
+      "time": "9h",
+      "url": "https://github.com/qjz0306/recursive-ai-development",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
       "title": "Panaversity/learn-ai-vs-ai-cybersecurity",
       "summary": "⭐ 15 estrellas — Hands-on bootcamp: build an AI defender (Sentinel) and a safe autonomous attacker (Raider) to secure a company's whole estate — network,",
-      "time": "77h",
+      "time": "78h",
       "url": "https://github.com/panaversity/learn-ai-vs-ai-cybersecurity",
       "stars": "15"
     },
@@ -128,7 +284,7 @@
       "content_type": "repo",
       "title": "HaoyanZhang123/zhanghaoyan-learning-library",
       "summary": "⭐ 4 estrellas — Eight self-study textbooks on AI, data, biology, engineering and product thinking. 八本 AI／数据／生物／工程／产品方向的自学教材。",
-      "time": "49h",
+      "time": "50h",
       "url": "https://github.com/HaoyanZhang123/zhanghaoyan-learning-library",
       "stars": "4"
     },
@@ -200,8 +356,92 @@
       "content_type": "repo",
       "title": "Ericyoc/neural_network_topologies_poc",
       "summary": "⭐ 0 estrellas — Interactive Google Colab exploration of 20 neural network topologies and related computational models, linking architecture, Python",
-      "time": "42h",
+      "time": "43h",
       "url": "https://github.com/ericyoc/neural_network_topologies_poc",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Investigación",
+      "content_type": "repo",
+      "title": "Sourish-codes/VisionEdge",
+      "summary": "⭐ 1 estrellas — A local AI computer vision platform featuring nine interactive labs, custom CNN training, real-time visual analysis and reproducible model",
+      "time": "2h",
+      "url": "https://github.com/sourish-codes/VisionEdge",
+      "stars": "1"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "AnshikaCreator/CattleVision-AI",
+      "summary": "⭐ 0 estrellas — A computer vision project exploring cattle health image classification using MobileNetV2, Transfer Learning, TensorFlow and Keras, with data",
+      "time": "ahora",
+      "url": "https://github.com/AnshikaCreator/CattleVision-AI",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "Alexandre-Abdelatif/ai-crypto-energy",
+      "summary": "⭐ 0 estrellas — Will AI use more electricity than Bitcoin? Comparison, scenarios to 2035, water and carbon, with an interactive dashboard and methods tested on",
+      "time": "5h",
+      "url": "https://github.com/Alexandre-Abdelatif/ai-crypto-energy",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "Prachikhatrii/SEARCHNEST",
+      "summary": "⭐ 0 estrellas — AI-powered semantic search desktop application built with Python, Tkinter, txtai, and Sentence Transformers, featuring text and voice search.",
+      "time": "5h",
+      "url": "https://github.com/Prachikhatrii/SEARCHNEST",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "Moramakhlouf-ops/AI-GDP-at-Risk",
+      "summary": "⭐ 0 estrellas — Does AI readiness protect economies from severe downturns? Growth-at-Risk panel quantile regressions (MMQR) for 150 economies, 2017-2024, with",
+      "time": "2h",
+      "url": "https://github.com/moramakhlouf-ops/AI-GDP-at-Risk",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "repo",
+      "title": "Yuvipandey05/CV-PRO-Resume-Analyzer",
+      "summary": "⭐ 0 estrellas — AI-powered resume analyzer with ATS scoring, job matching and keyword analysis using Python and Flask.",
+      "time": "5h",
+      "url": "https://github.com/yuvipandey05/CV-PRO-Resume-Analyzer",
+      "stars": "0"
+    },
+    {
+      "source": "GitHub Trending — IA",
+      "source_type": "github",
+      "lang": "en",
+      "cat": "Investigación",
+      "content_type": "repo",
+      "title": "Geethanjali111/Emotion-prediction",
+      "summary": "⭐ 0 estrellas — Moodline – An AI-powered text emotion detection application that uses a BiGRU deep learning model to analyze text and predict emotions with",
+      "time": "5h",
+      "url": "https://github.com/geethanjali111/Emotion-prediction",
       "stars": "0"
     },
     {
@@ -349,7 +589,7 @@
       "content_type": "paper",
       "title": "Frontier Models are Strong Closed-Loop Drivers",
       "summary": "Recent advances in frontier vision-language models (VLMs) have demonstrated their potential for embodied decision-making, yet their capabilities in closed-loop",
-      "time": "18h",
+      "time": "19h",
       "url": "https://arxiv.org/abs/2612.37685v1",
       "arxiv": "2612.37685v1"
     },
@@ -559,7 +799,7 @@
       "content_type": "paper",
       "title": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information",
       "summary": "Responsibility attribution in probabilistic multi-agent systems is not purely causal: two agents may contribute equally to an undesirable outcome, yet deserve",
-      "time": "18h",
+      "time": "19h",
       "url": "https://arxiv.org/abs/2612.37674v1",
       "arxiv": "2612.37674v1"
     },
@@ -751,7 +991,7 @@
       "content_type": "paper",
       "title": "When Do System One Models Pay Off? Diagnosing and Adapting Typed Decision Models for Code-Mixed Classification",
       "summary": "Typed decision models, often called System One models, return a probability for each of several described options, so they need no training labels. With a few",
-      "time": "19h",
+      "time": "20h",
       "url": "https://arxiv.org/abs/2612.37559v1",
       "arxiv": "2612.37559v1"
     },
@@ -787,7 +1027,7 @@
       "content_type": "paper",
       "title": "Learning Conditional and Joint Transmitter Placement from City Maps",
       "summary": "Transmitter placement is usually solved by search, from classical optimization to reinforcement learning, which evaluates a propagation model for many",
-      "time": "18h",
+      "time": "19h",
       "url": "https://arxiv.org/abs/2612.37681v1",
       "arxiv": "2612.37681v1"
     },
@@ -799,7 +1039,7 @@
       "content_type": "paper",
       "title": "Source-Relative Conditioning for Learning Solution Operators in Heterogeneous Media",
       "summary": "A surrogate for a localized source must predict how the entire solution field changes when the source moves. We study how to communicate the source position to",
-      "time": "18h",
+      "time": "19h",
       "url": "https://arxiv.org/abs/2612.37678v1",
       "arxiv": "2612.37678v1"
     },
@@ -904,7 +1144,7 @@
       "content_type": "video",
       "title": "Les pidieron optimizar un chip y organizaron una boda: el caso EIM1 de OpenAI",
       "summary": "Los agentes de EIM1 tenían pruebas pendientes. Su coordinador dejó el trabajo para después de una boda virtual que ellos mismos organizaron. ¿Cómo se llega de",
-      "time": "44h",
+      "time": "45h",
       "url": "https://www.youtube.com/watch?v=ngWeHzS9HP0"
     },
     {
@@ -970,7 +1210,7 @@
       "content_type": "video",
       "title": "LoRA para Adaptar IA ⚡ Entrena el 1 % y Pon a Prueba su Generalización",
       "summary": "LoRA permite adaptar una inteligencia artificial entrenando solo el 1 % de parámetros nuevos, sin modificar los pesos originales. En este experimento, una red",
-      "time": "5h",
+      "time": "6h",
       "url": "https://www.youtube.com/watch?v=6SDJzh95JMo"
     },
     {
@@ -1245,7 +1485,7 @@
       "content_type": "news",
       "title": "Meta Muses can now talk to each other",
       "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal",
-      "time": "26h",
+      "time": "27h",
       "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
     },
     {
@@ -1366,7 +1606,7 @@
       "content_type": "news",
       "title": "This $99 phone has a vibe-codable OS",
       "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone",
-      "time": "2h",
+      "time": "3h",
       "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os"
     },
     {
@@ -1434,6 +1674,28 @@
       "summary": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, &#8220;Is it still worth",
       "time": "38h",
       "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42"
+    },
+    {
+      "source": "Xataka IA",
+      "source_type": "rss",
+      "lang": "es",
+      "cat": "Herramientas",
+      "content_type": "news",
+      "title": "Sigue el \"calendario de hackviento\" en tiempo real con los ciberataques en España este diciembre",
+      "summary": "<p> <img",
+      "time": "ahora",
+      "url": "https://www.xataka.com/seguridad/sigue-calendario-hackviento-tiempo-real-ciberataques-espana-este-diciembre"
+    },
+    {
+      "source": "The Verge — AI",
+      "source_type": "rss",
+      "lang": "en",
+      "cat": "Herramientas",
+      "content_type": "news",
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy",
+      "time": "1h",
+      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses"
     }
   ]
 }
