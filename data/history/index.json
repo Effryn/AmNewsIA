@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-26",
+    "date_label": "26 de diciembre de 2026",
+    "new_articles": 125,
+    "duration_label": "2:39"
+  },
+  {
+    "date": "2026-12-25",
+    "date_label": "25 de diciembre de 2026",
+    "new_articles": 32,
+    "duration_label": "2:32"
+  },
+  {
     "date": "2026-12-24",
     "date_label": "24 de diciembre de 2026",
     "new_articles": 86,
