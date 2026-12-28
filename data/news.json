@@ -9,7 +9,7 @@
   "stats": {
     "new_articles": 40,
     "sources": 44,
-    "updated_label": "13:10"
+    "updated_label": "14:43"
   },
   "iaday": {
     "reading_minutes": "24 min",
@@ -34,7 +34,7 @@
       "content_type": "repo",
       "title": "Riyan-Abdullah/SmartLearn-AI",
       "summary": "⭐ 0 estrellas — Una plataforma educativa inteligente impulsada por IA que ofrece aprendizaje personalizado, análisis académicos, predicciones basadas en",
-      "time": "42h",
+      "time": "43h",
       "url": "https://github.com/Riyan-Abdullah/SmartLearn-AI",
       "stars": "0"
     },
@@ -46,7 +46,7 @@
       "content_type": "repo",
       "title": "Caiolucass/JobPulse",
       "summary": "⭐ 5 estrellas — Búsqueda de empleo con currículums específicos del puesto: aplicación instalable, kit MCP para operaciones de carrera y cualquier AI.",
-      "time": "146h",
+      "time": "148h",
       "url": "https://github.com/caiolucass/JobPulse",
       "stars": "5"
     },
@@ -58,7 +58,7 @@
       "content_type": "repo",
       "title": "Liquidsilver2000/entidad-de-aprendizaje-reforzamiento",
       "summary": "⭐ 0 estrellas — Tablero para el entrenamiento y evaluación de agentes de aprendizaje por refuerzo.",
-      "time": "116h",
+      "time": "117h",
       "url": "https://github.com/Liquidsilver2000/reinforcement-learning-agent",
       "stars": "0"
     },
@@ -70,7 +70,7 @@
       "content_type": "repo",
       "title": "NathanNT/AI-play-clash",
       "summary": "⭐ 5 estrellas — Una red neuronal aprende a atacar en Clash of Clans: primero imitación, luego aprendizaje por refuerzo. Papel y herramientas para construir tu",
-      "time": "121h",
+      "time": "122h",
       "url": "https://github.com/NathanNT/AI-play-clash",
       "stars": "5"
     },
@@ -82,7 +82,7 @@
       "content_type": "repo",
       "title": "Senithkuruvitage/SentiMind-AI",
       "summary": "⭐ 3 estrellas — Un proyecto de análisis de sentimientos que explora el aprendizaje automático, el procesamiento del lenguaje natural, el preprocesamiento del",
-      "time": "30h",
+      "time": "32h",
       "url": "https://github.com/senithkuruvitage/SentiMind-AI",
       "stars": "3"
     },
@@ -94,7 +94,7 @@
       "content_type": "repo",
       "title": "Emrullah-enis-ctnky/DiskRadarwithAI",
       "summary": "⭐ 3 estrellas — Analizador de espacio en disco y buscador de duplicados rápido y con enfoque en la privacidad para Windows, Linux y macOS con opción de",
-      "time": "101h",
+      "time": "102h",
       "url": "https://github.com/emrullah-enis-ctnky/DiskRadarwithAI",
       "stars": "3"
     },
@@ -106,7 +106,7 @@
       "content_type": "paper",
       "title": "BenchSage: Construcción de Pruebas de Agentes Ejecutables a partir de Solicitudes de Lengua Común",
       "summary": "Evaluando a los agentes de inteligencia artificial requiere probar cómo actúan en entornos reales, lo cual es costoso de construir y verificar manualmente. Los",
-      "time": "117h",
+      "time": "118h",
       "url": "https://huggingface.co/papers/2612.40707"
     },
     {
@@ -117,7 +117,7 @@
       "content_type": "paper",
       "title": "No Solo Marca los Errores, Muestra a los Modelos una Manera de Avanzar - SteerGen: Orientación de agentes LLM con políticas de datos-temporal",
       "summary": "Los agentes de modelos de lenguaje de gran tamaño (LLM) cada vez realizan tareas como resolver solicitudes de soporte al cliente y hacer reservas. Estas tareas",
-      "time": "141h",
+      "time": "142h",
       "url": "https://huggingface.co/papers/2612.39241"
     },
     {
@@ -128,7 +128,7 @@
       "content_type": "repo",
       "title": "A220man/nexus-hub-146",
       "summary": "⭐ 2 estrellas — Ryan Vo | En progreso: nexus-hub-146",
-      "time": "29h",
+      "time": "31h",
       "url": "https://github.com/A220man/nexus-hub-146",
       "stars": "2"
     },
@@ -140,7 +140,7 @@
       "content_type": "repo",
       "title": "ALANDVO/axiom-foundry-145",
       "summary": "⭐ 2 estrellas — Alan Vo | Trabajo en progreso: axiom-foundry-145",
-      "time": "26h",
+      "time": "28h",
       "url": "https://github.com/ALANDVO/axiom-foundry-145",
       "stars": "2"
     },
@@ -152,7 +152,7 @@
       "content_type": "repo",
       "title": "ALANDVO/orbit-hub-147",
       "summary": "⭐ 2 estrellas — Alan Vo | Trabajo en progreso: orbit-hub-147",
-      "time": "27h",
+      "time": "29h",
       "url": "https://github.com/ALANDVO/orbit-hub-147",
       "stars": "2"
     },
@@ -164,7 +164,7 @@
       "content_type": "repo",
       "title": "ALANDVO/lumen-console-147",
       "summary": "⭐ 2 estrellas — Alan Vo | Trabajo en progreso: lumen-console-147",
-      "time": "28h",
+      "time": "30h",
       "url": "https://github.com/ALANDVO/lumen-console-147",
       "stars": "2"
     },
@@ -176,7 +176,7 @@
       "content_type": "repo",
       "title": "Arceus6667-art/EquiCollect-AI-Recuperación-de-Débitos",
       "summary": "⭐ 1 estrella — EquiCollect AI — Una plataforma de recuperación de deudas impulsada por IA para bancos y NBFCs, que utiliza XGBoost, IA explicativa (TreeSHAP),",
-      "time": "34h",
+      "time": "35h",
       "url": "https://github.com/arceus6667-art/EquiCollect-AI-Debt-Recovery",
       "stars": "1"
     },
@@ -188,7 +188,7 @@
       "content_type": "repo",
       "title": "SISTEMA DE CIERRE DE PUERTA CON RECONOCIMIENTO FACIAL KURUBA-SANJAY2337/ai",
       "summary": "⭐ 0 estrellas — Sistema de desbloqueo de puerta mediante reconocimiento facial publicado por la patente — Kendryte K210 + bloqueo solenoides Arduino",
-      "time": "49h",
+      "time": "51h",
       "url": "https://github.com/KURUBA-SANJAY2337/ai-face-recognition-door-locking-system",
       "stars": "0"
     },
@@ -200,7 +200,7 @@
       "content_type": "paper",
       "title": "NumericBridge: Mitigando las Discrepancias Numéricas en Pila de GPU y NPU Existentes a Escala",
       "summary": "Mover grandes modelos de lenguaje entre pilas existentes de GPU y NPU puede cambiar sus predicciones y actualizaciones de parámetros. Para los ingenieros de",
-      "time": "117h",
+      "time": "118h",
       "url": "https://huggingface.co/papers/2612.41334"
     },
     {
@@ -211,7 +211,7 @@
       "content_type": "paper",
       "title": "Skydive Duo: Construye, no tragues — Enlace diferenciable para multimodalidad libre de desplazamiento y comunicación bidireccional en tiempo real",
       "summary": "La conexión de modalidades es crucial. Determina cómo un modelo de lenguaje grande (MLG) percibe, razona y actúa sobre flujos continuos de sensores sin",
-      "time": "189h",
+      "time": "190h",
       "url": "https://huggingface.co/papers/2612.27098"
     },
     {
@@ -222,7 +222,7 @@
       "content_type": "paper",
       "title": "UniVA-Skill: Un agente completo para la automatización de la producción de video",
       "summary": "Los modelos de video pueden ahora renderizar escenas que se mantienen en una publicidad o un corto filmado. Aún rara vez un solo prompt produce un film que el",
-      "time": "165h",
+      "time": "166h",
       "url": "https://huggingface.co/papers/2612.37753"
     },
     {
@@ -233,7 +233,7 @@
       "content_type": "paper",
       "title": "Donde los costados se encuentran con las paredes: Evidencia de uniones para agentes CAD en partes de pared delgada parcialmente escaneadas",
       "summary": "Los agentes de codificación pueden ahora escribir programas CAD editables para escaneos 3D, pero en partes delgadas, obtienen la forma general correcta y las",
-      "time": "117h",
+      "time": "118h",
       "url": "https://huggingface.co/papers/2612.40423"
     },
     {
@@ -244,7 +244,7 @@
       "content_type": "paper",
       "title": "Hablar, Planificar, Cambiar: Un Referente y un Agente Interactivo para Actuar en Función de los Propósitos Evolventes del Usuario",
       "summary": "Cuando los usuarios hablan para revisar tareas en curso, los robots deben planificar desde el estado dejado por las acciones anteriores e intercambiar tareas",
-      "time": "141h",
+      "time": "142h",
       "url": "https://huggingface.co/papers/2612.37610"
     },
     {
@@ -255,7 +255,7 @@
       "content_type": "paper",
       "title": "Modelos de Movimiento para el Control de Robots",
       "summary": "Introducimos los Modelos de Mundo en Movimiento (MWM), un marco para el control del robot condicionado por el lenguaje que predice conjuntamente futuros",
-      "time": "117h",
+      "time": "118h",
       "url": "https://huggingface.co/papers/2612.41448"
     },
     {
@@ -266,7 +266,7 @@
       "content_type": "paper",
       "title": "Basil 1B: Construcción de un Modelo de Lenguaje que Difunde Razonamiento con Entrenamiento Eficiente en Recursos",
       "summary": "Presentamos Basil 1B, un modelo de lenguaje de difusión de bloques con un billón de parámetros entrenado desde cero para razonar sobre matemáticas, código y",
-      "time": "165h",
+      "time": "166h",
       "url": "https://huggingface.co/papers/2612.37545"
     },
     {
@@ -277,7 +277,7 @@
       "content_type": "paper",
       "title": "Un Native MLLM para unificar la razonamiento espacial en streaming y la reconstrucción",
       "summary": "La respuesta a preguntas espaciales sobre un flujo de video requiere comprender su geometría, y recuperar la profundidad y la postura de la cámara hace que",
-      "time": "117h",
+      "time": "118h",
       "url": "https://huggingface.co/papers/2612.41456"
     },
     {
@@ -288,7 +288,7 @@
       "content_type": "paper",
       "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
       "summary": "Apoyados en modelos de lenguaje de gran escala multimodales, los asistentes egocéntricos en gafas inteligentes prometen extender la memoria humana al recordar",
-      "time": "237h",
+      "time": "238h",
       "url": "https://huggingface.co/papers/2612.32646"
     },
     {
@@ -299,7 +299,7 @@
       "content_type": "paper",
       "title": "UniLatent: Alineación Latente Escalable entre VAEs de Imágenes y Videos Heterogéneos",
       "summary": "Los modelos generativos visuales se basan en VAEs incompatibles, atrapando decodificadores, super-resolutores, editores y transformadores de difusión en silos",
-      "time": "117h",
+      "time": "118h",
       "url": "https://huggingface.co/papers/2612.40750"
     },
     {
@@ -310,7 +310,7 @@
       "content_type": "paper",
       "title": "HOI-World: Generación conjunta de video y geometría 4D para la interacción mano-objeto",
       "summary": "La predicción de la interacción mano-objeto (HOI) en 4D es desafiante debido a la severa ocultación y las anotaciones limitadas de HOI, lo que hace difícil",
-      "time": "117h",
+      "time": "118h",
       "url": "https://huggingface.co/papers/2612.40471"
     },
     {
@@ -321,7 +321,7 @@
       "content_type": "paper",
       "title": "Muón Programado por Ángulo: Reemplazando la Disminución Implícita por Pasos con un Esquema Explícito",
       "summary": "El orthogonalización del momentum permite que la norma de cada actualización de matriz esté fijada por la tasa de aprendizaje y la forma de la matriz. Sin",
-      "time": "189h",
+      "time": "190h",
       "url": "https://huggingface.co/papers/2612.34357"
     },
     {
@@ -332,7 +332,7 @@
       "content_type": "paper",
       "title": "TRACER: Calibración consciente del tiempo para la reducción de errores en modelos del mundo causal cuantizados",
       "summary": "Los modelos de mundo causal permiten la generación interactiva de videos bajo el control de la cámara y las acciones, pero sus núcleos basados en Transformador",
-      "time": "189h",
+      "time": "190h",
       "url": "https://huggingface.co/papers/2612.35525"
     },
     {
@@ -343,7 +343,7 @@
       "content_type": "video",
       "title": "Google se ha pasado con la IA (11 novedades que tienes que ver)",
       "summary": "Google ha sacado 11 novedades de golpe y en este vídeo te las enseño funcionando, una por una, y te digo dónde puedes probar cada una: un agente que te avisa",
-      "time": "24h",
+      "time": "25h",
       "url": "https://www.youtube.com/watch?v=f2D4wYh1FRM"
     },
     {
@@ -354,7 +354,7 @@
       "content_type": "video",
       "title": "Una nueva forma de manejar Agentes",
       "summary": "Hace meses que estoy trabajando en una forma diferente de controlar agentes, que vaya con mis expectativas y sea el balance perfecto entre abstracción y",
-      "time": "31h",
+      "time": "33h",
       "url": "https://www.youtube.com/shorts/cdjKkxfIfqs"
     },
     {
@@ -365,7 +365,7 @@
       "content_type": "news",
       "title": "Un programador quiso averiguar por qué Claude le cerró dos cuentas. Terminó descubriendo cómo Anthropic espiaba a sus usuarios",
       "summary": "<p> <img",
-      "time": "6h",
+      "time": "8h",
       "url": "https://www.xataka.com/robotica-e-ia/programador-quiso-averiguar-que-claude-le-cerro-dos-cuentas-termino-descubriendo-como-anthropic-espiaba-a-sus-usuarios"
     },
     {
@@ -376,7 +376,7 @@
       "content_type": "news",
       "title": "Conozca Superinteligencia 1: Un modelo de razonamiento de 72,9 millones de parámetros",
       "summary": "CyberTofue ha lanzado Superintelligence 1, un modelo de razonamiento con 72,9 millones de parámetros preentrenado en 20 billones de tokens. La versión 1.1.0",
-      "time": "29h",
+      "time": "30h",
       "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/"
     },
     {
@@ -387,7 +387,7 @@
       "content_type": "news",
       "title": "Garantías de criptanálisis dedicadas para Gemini",
       "summary": "",
-      "time": "25h",
+      "time": "26h",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
     },
     {
@@ -398,7 +398,7 @@
       "content_type": "news",
       "title": "¿Qué es un Modelo de Decisión? Cómo Funciona, Mejores Modelos y Limitaciones",
       "summary": "Un modelo de decisión es un modelo de IA que elige entre las respuestas que defines e devuelve una probabilidad para cada una. Este guía explica cómo funcionan",
-      "time": "6h",
+      "time": "7h",
       "url": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/"
     },
     {
@@ -409,7 +409,7 @@
       "content_type": "news",
       "title": "De los Modelos Full-Duplex a el Uso de Computadoras de Voz: Las Mejores 12 Tecnologías de Inteligencia Artificial de la Voz de 2026",
       "summary": "Un guía de campo para 12 tecnologías de inteligencia artificial de voz que definieron 2026, desde modelos full-duplex hasta la detección de deepfake. Cada",
-      "time": "18h",
+      "time": "20h",
       "url": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/"
     },
     {
@@ -420,7 +420,7 @@
       "content_type": "news",
       "title": "Mejores Herramientas de Revisión de Código de IA en 2026: Cubic, Copilot, CodeRabbit, Qodo y más",
       "summary": "Se evaluaron los 9 mejores herramientas de revisión de código AI en dos pruebas independientes. Cubic ocupa el primer lugar, seguido por GitHub Copilot y",
-      "time": "33h",
+      "time": "35h",
       "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/"
     },
     {
@@ -431,7 +431,7 @@
       "content_type": "news",
       "title": "Conoce a Orion: Un Nuevo Software de Optimización Superhumana",
       "summary": "<p>Orion es un solver de optimización matemática de SLAI y AutoKernel que no se basa en LLMs. Sus gráficos auto-reportados muestran un liderazgo sobre dos",
-      "time": "34h",
+      "time": "35h",
       "url": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/"
     },
     {
@@ -442,7 +442,7 @@
       "content_type": "news",
       "title": "Trump se niega a firmar una ley más estricta sobre el control de exportación de IA, pero permitirá que se convierta en ley.",
       "summary": "El presidente Donald Trump dice que no firmará una ley de control de exportaciones que limite el acceso de China a chips de inteligencia artificial avanzados,",
-      "time": "ahora",
+      "time": "2h",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
     },
     {
@@ -453,7 +453,7 @@
       "content_type": "news",
       "title": "Estoy dispuesto a transferir mi bandeja de entrada a la AI.",
       "summary": "Nunca más quiero mirar directamente en mi bandeja de entrada de correo electrónico. Elimino los correos electrónicos, pero al día siguiente vuelven. Me",
-      "time": "3h",
+      "time": "4h",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
     },
     {
@@ -464,7 +464,7 @@
       "content_type": "news",
       "title": "El año en que la IA rompió nuestra fe en el mundo escrito",
       "summary": "El escritura por IA está por todas partes: en sitios web de fanfiction y en las páginas de opinión de periódicos importantes, en pequeñas revistas literarias",
-      "time": "3h",
+      "time": "5h",
       "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
     },
     {
@@ -475,7 +475,7 @@
       "content_type": "news",
       "title": "La carrera de la IA hacia dónde?",
       "summary": "Sea lo que sea que estemos intentando lograr con la IA, se siente que no lo estamos haciendo lo suficientemente rápido. Oímos tanto sobre la gran carrera de la",
-      "time": "4h",
+      "time": "5h",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
     }
   ]
